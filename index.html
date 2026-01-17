@@ -1,0 +1,826 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Architecture of Complicity</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    :root {
+      --bg-primary: #0a0a0c;
+      --bg-secondary: #111115;
+      --bg-tertiary: #18181c;
+      --text-primary: #e8e8ec;
+      --text-secondary: #8a8a94;
+      --text-muted: #55555f;
+      --accent-complicity: #c9a227;
+      --accent-hostage: #a23b72;
+      --accent-spiral: #2d5a7b;
+      --accent-demob: #5a7a2d;
+      --border: #2a2a30;
+      --glow: rgba(255, 255, 255, 0.03);
+    }
+
+    body {
+      font-family: 'IBM Plex Sans', -apple-system, sans-serif;
+      background: var(--bg-primary);
+      color: var(--text-primary);
+      min-height: 100vh;
+      overflow-x: hidden;
+    }
+
+    /* Grid Background */
+    .grid-bg {
+      position: fixed;
+      inset: 0;
+      background-image: 
+        linear-gradient(var(--border) 1px, transparent 1px),
+        linear-gradient(90deg, var(--border) 1px, transparent 1px);
+      background-size: 60px 60px;
+      opacity: 0.15;
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    /* Header */
+    header {
+      position: relative;
+      z-index: 10;
+      padding: 2rem 3rem;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+    }
+
+    .title-block h1 {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 0.75rem;
+      font-weight: 500;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      margin-bottom: 0.5rem;
+    }
+
+    .title-block h2 {
+      font-size: 1.75rem;
+      font-weight: 300;
+      letter-spacing: -0.02em;
+    }
+
+    .meta {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 0.7rem;
+      color: var(--text-muted);
+      text-align: right;
+    }
+
+    /* Main Layout */
+    main {
+      position: relative;
+      z-index: 5;
+      display: grid;
+      grid-template-columns: 1fr 380px;
+      height: calc(100vh - 100px);
+    }
+
+    /* Visualization Area */
+    .viz-container {
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 3rem;
+    }
+
+    .machine {
+      position: relative;
+      width: 520px;
+      height: 520px;
+      flex-shrink: 0;
+    }
+
+    /* Central Hub */
+    .hub {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      width: 100px;
+      height: 100px;
+      border-radius: 50%;
+      background: var(--bg-tertiary);
+      border: 1px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      z-index: 10;
+    }
+
+    .hub:hover {
+      border-color: var(--text-muted);
+      box-shadow: 0 0 40px var(--glow);
+    }
+
+    .hub-icon {
+      width: 24px;
+      height: 24px;
+      margin-bottom: 6px;
+      opacity: 0.6;
+    }
+
+    .hub-label {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 0.6rem;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--text-muted);
+    }
+
+    /* Loop Containers */
+    .loop {
+      position: absolute;
+      width: 150px;
+      height: 150px;
+      cursor: pointer;
+      transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    .loop:hover {
+      transform: scale(1.05);
+    }
+
+    .loop.active {
+      transform: scale(1.08);
+    }
+
+    .loop-ring {
+      position: absolute;
+      inset: 0;
+      border-radius: 50%;
+      border: 1px solid var(--border);
+      transition: all 0.3s ease;
+    }
+
+    .loop:hover .loop-ring,
+    .loop.active .loop-ring {
+      border-width: 2px;
+    }
+
+    .loop-inner {
+      position: absolute;
+      inset: 20px;
+      border-radius: 50%;
+      background: var(--bg-secondary);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 1rem;
+    }
+
+    .loop-number {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 0.6rem;
+      color: var(--text-muted);
+      margin-bottom: 4px;
+    }
+
+    .loop-title {
+      font-size: 0.75rem;
+      font-weight: 500;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      line-height: 1.3;
+    }
+
+    /* Loop Positions */
+    .loop-complicity {
+      top: -20px;
+      left: 50%;
+      transform: translateX(-50%);
+    }
+    .loop-complicity:hover {
+      transform: translateX(-50%) scale(1.05);
+    }
+    .loop-complicity.active {
+      transform: translateX(-50%) scale(1.08);
+    }
+    .loop-complicity .loop-ring { border-color: var(--accent-complicity); opacity: 0.4; }
+    .loop-complicity:hover .loop-ring,
+    .loop-complicity.active .loop-ring { opacity: 1; }
+    .loop-complicity .loop-title { color: var(--accent-complicity); }
+
+    .loop-hostage {
+      top: 50%;
+      right: -20px;
+      transform: translateY(-50%);
+    }
+    .loop-hostage:hover {
+      transform: translateY(-50%) scale(1.05);
+    }
+    .loop-hostage.active {
+      transform: translateY(-50%) scale(1.08);
+    }
+    .loop-hostage .loop-ring { border-color: var(--accent-hostage); opacity: 0.4; }
+    .loop-hostage:hover .loop-ring,
+    .loop-hostage.active .loop-ring { opacity: 1; }
+    .loop-hostage .loop-title { color: var(--accent-hostage); }
+
+    .loop-spiral {
+      bottom: -20px;
+      left: 50%;
+      transform: translateX(-50%);
+    }
+    .loop-spiral:hover {
+      transform: translateX(-50%) scale(1.05);
+    }
+    .loop-spiral.active {
+      transform: translateX(-50%) scale(1.08);
+    }
+    .loop-spiral .loop-ring { border-color: var(--accent-spiral); opacity: 0.4; }
+    .loop-spiral:hover .loop-ring,
+    .loop-spiral.active .loop-ring { opacity: 1; }
+    .loop-spiral .loop-title { color: var(--accent-spiral); }
+
+    .loop-demob {
+      top: 50%;
+      left: -20px;
+      transform: translateY(-50%);
+    }
+    .loop-demob:hover {
+      transform: translateY(-50%) scale(1.05);
+    }
+    .loop-demob.active {
+      transform: translateY(-50%) scale(1.08);
+    }
+    .loop-demob .loop-ring { border-color: var(--accent-demob); opacity: 0.4; }
+    .loop-demob:hover .loop-ring,
+    .loop-demob.active .loop-ring { opacity: 1; }
+    .loop-demob .loop-title { color: var(--accent-demob); }
+
+    /* Connection Lines */
+    .connections {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+    }
+
+    .connections svg {
+      width: 100%;
+      height: 100%;
+    }
+
+    .connection-line {
+      stroke: var(--border);
+      stroke-width: 1;
+      fill: none;
+      opacity: 0.5;
+    }
+
+    /* Animated Particles */
+    .particle {
+      position: absolute;
+      width: 4px;
+      height: 4px;
+      border-radius: 50%;
+      pointer-events: none;
+    }
+
+    /* Sidebar */
+    .sidebar {
+      border-left: 1px solid var(--border);
+      background: var(--bg-secondary);
+      padding: 2rem;
+      display: flex;
+      flex-direction: column;
+      overflow-y: auto;
+      max-height: calc(100vh - 100px);
+    }
+
+    .sidebar-intro {
+      padding-bottom: 1.5rem;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 1.5rem;
+    }
+
+    .sidebar-intro p {
+      font-size: 0.85rem;
+      line-height: 1.7;
+      color: var(--text-secondary);
+    }
+
+    .detail-panel {
+      flex: 1;
+      opacity: 0;
+      transform: translateY(10px);
+      transition: all 0.4s ease;
+    }
+
+    .detail-panel.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .detail-header {
+      margin-bottom: 1.5rem;
+    }
+
+    .detail-label {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 0.65rem;
+      text-transform: uppercase;
+      letter-spacing: 0.15em;
+      color: var(--text-muted);
+      margin-bottom: 0.5rem;
+    }
+
+    .detail-title {
+      font-size: 1.25rem;
+      font-weight: 400;
+      margin-bottom: 0.5rem;
+    }
+
+    .detail-thesis {
+      font-size: 0.8rem;
+      font-style: italic;
+      color: var(--text-secondary);
+      padding-left: 0.75rem;
+      border-left: 2px solid var(--border);
+    }
+
+    /* Mechanism Steps */
+    .mechanism {
+      margin-top: 1.5rem;
+    }
+
+    .mechanism-step {
+      position: relative;
+      padding-left: 1.5rem;
+      padding-bottom: 1.25rem;
+      border-left: 1px solid var(--border);
+      margin-left: 0.5rem;
+    }
+
+    .mechanism-step:last-child {
+      border-left-color: transparent;
+      padding-bottom: 0;
+    }
+
+    .mechanism-step::before {
+      content: '';
+      position: absolute;
+      left: -4px;
+      top: 0;
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--bg-primary);
+      border: 1px solid var(--text-muted);
+    }
+
+    .step-label {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 0.6rem;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--text-muted);
+      margin-bottom: 0.35rem;
+    }
+
+    .step-text {
+      font-size: 0.8rem;
+      line-height: 1.6;
+      color: var(--text-secondary);
+    }
+
+    .step-evidence {
+      margin-top: 0.5rem;
+      padding: 0.5rem 0.75rem;
+      background: var(--bg-tertiary);
+      border-radius: 4px;
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 0.7rem;
+      color: var(--accent-complicity);
+    }
+
+    /* Implication */
+    .implication {
+      margin-top: 1.5rem;
+      padding: 1rem;
+      background: var(--bg-tertiary);
+      border-radius: 6px;
+      border-left: 3px solid var(--text-muted);
+    }
+
+    .implication-label {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 0.6rem;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--text-muted);
+      margin-bottom: 0.5rem;
+    }
+
+    .implication-text {
+      font-size: 0.8rem;
+      line-height: 1.6;
+      color: var(--text-primary);
+    }
+
+    /* Placeholder State */
+    .placeholder {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      height: 100%;
+      text-align: center;
+      color: var(--text-muted);
+    }
+
+    .placeholder-icon {
+      width: 48px;
+      height: 48px;
+      margin-bottom: 1rem;
+      opacity: 0.3;
+    }
+
+    .placeholder p {
+      font-size: 0.85rem;
+    }
+
+    /* Footer */
+    footer {
+      position: relative;
+      z-index: 10;
+      padding: 1rem 3rem;
+      border-top: 1px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 0.65rem;
+      color: var(--text-muted);
+    }
+
+    footer a {
+      color: var(--text-secondary);
+      text-decoration: none;
+    }
+
+    footer a:hover {
+      color: var(--text-primary);
+    }
+
+    /* Responsive */
+    @media (max-width: 1024px) {
+      main {
+        grid-template-columns: 1fr;
+      }
+      .sidebar {
+        border-left: none;
+        border-top: 1px solid var(--border);
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="grid-bg"></div>
+  
+  <header>
+    <div class="title-block">
+      <h1>Interactive Framework</h1>
+      <h2>The Architecture of Complicity</h2>
+    </div>
+    <div class="meta">
+      <div>Georgia State Capture Analysis</div>
+      <div>2024 — CCG Research</div>
+    </div>
+  </header>
+
+  <main>
+    <div class="viz-container">
+      <div class="machine">
+        <!-- Connection Lines SVG -->
+        <svg class="connections" viewBox="0 0 520 520">
+          <line class="connection-line" x1="260" y1="130" x2="260" y2="210" />
+          <line class="connection-line" x1="390" y1="260" x2="310" y2="260" />
+          <line class="connection-line" x1="260" y1="390" x2="260" y2="310" />
+          <line class="connection-line" x1="130" y1="260" x2="210" y2="260" />
+          <!-- Diagonal connections between loops -->
+          <line class="connection-line" x1="170" y1="170" x2="350" y2="350" style="opacity: 0.2;" />
+          <line class="connection-line" x1="350" y1="170" x2="170" y2="350" style="opacity: 0.2;" />
+        </svg>
+
+        <!-- Central Hub -->
+        <div class="hub" data-loop="hub">
+          <svg class="hub-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <circle cx="12" cy="12" r="3"/>
+            <path d="M12 1v4M12 19v4M1 12h4M19 12h4"/>
+            <path d="M4.22 4.22l2.83 2.83M16.95 16.95l2.83 2.83M4.22 19.78l2.83-2.83M16.95 7.05l2.83-2.83"/>
+          </svg>
+          <span class="hub-label">Oligarch</span>
+        </div>
+
+        <!-- Loop: Complicity Cycle -->
+        <div class="loop loop-complicity" data-loop="complicity">
+          <div class="loop-ring"></div>
+          <div class="loop-inner">
+            <span class="loop-number">I</span>
+            <span class="loop-title">The Complicity<br>Cycle</span>
+          </div>
+        </div>
+
+        <!-- Loop: Hostage Equilibrium -->
+        <div class="loop loop-hostage" data-loop="hostage">
+          <div class="loop-ring"></div>
+          <div class="loop-inner">
+            <span class="loop-number">II</span>
+            <span class="loop-title">The Hostage<br>Equilibrium</span>
+          </div>
+        </div>
+
+        <!-- Loop: Autocratic Spiral -->
+        <div class="loop loop-spiral" data-loop="spiral">
+          <div class="loop-ring"></div>
+          <div class="loop-inner">
+            <span class="loop-number">III</span>
+            <span class="loop-title">The Autocratic<br>Spiral</span>
+          </div>
+        </div>
+
+        <!-- Loop: Demobilization -->
+        <div class="loop loop-demob" data-loop="demob">
+          <div class="loop-ring"></div>
+          <div class="loop-inner">
+            <span class="loop-number">IV</span>
+            <span class="loop-title">The Demobilization<br>Cycle</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <aside class="sidebar">
+      <div class="sidebar-intro">
+        <p>A captured state survives not through force, but through <em>complicity</em>. Click a loop to understand the mechanism.</p>
+      </div>
+
+      <!-- Placeholder -->
+      <div class="placeholder" id="placeholder">
+        <svg class="placeholder-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1">
+          <circle cx="12" cy="12" r="10"/>
+          <path d="M12 6v6l4 2"/>
+        </svg>
+        <p>Select a feedback loop<br>to examine its mechanism</p>
+      </div>
+
+      <!-- Detail Panels -->
+      <div class="detail-panel" id="panel-complicity">
+        <div class="detail-header">
+          <div class="detail-label">Economic Loop</div>
+          <h3 class="detail-title" style="color: var(--accent-complicity);">The Complicity Cycle</h3>
+          <p class="detail-thesis">"Corruption is not a bug; it is a barrier to entry."</p>
+        </div>
+        <div class="mechanism">
+          <div class="mechanism-step">
+            <div class="step-label">Mechanism</div>
+            <p class="step-text">The state awards inflated public contracts to a select circle of companies.</p>
+            <div class="step-evidence">↳ GEL 684M in contracts to party donors (2023)</div>
+          </div>
+          <div class="mechanism-step">
+            <div class="step-label">Reinforcement</div>
+            <p class="step-text">Companies must "kick back" a percentage to party infrastructure as donations.</p>
+            <div class="step-evidence">↳ GEL 3.1M documented party donations</div>
+          </div>
+          <div class="mechanism-step">
+            <div class="step-label">Lock-in</div>
+            <p class="step-text">Creates a "Loyalty Tax." Independent businesses cannot compete. Winners become hostages—they must keep the regime in power to avoid prosecution for the kickbacks the regime demanded.</p>
+          </div>
+        </div>
+        <div class="implication">
+          <div class="implication-label">Strategic Implication</div>
+          <p class="implication-text">Sanctions on individual oligarchs often fail because the entire mid-tier business elite is structurally bound to regime survival.</p>
+        </div>
+      </div>
+
+      <div class="detail-panel" id="panel-hostage">
+        <div class="detail-header">
+          <div class="detail-label">Legal Loop</div>
+          <h3 class="detail-title" style="color: var(--accent-hostage);">The Hostage Equilibrium</h3>
+          <p class="detail-thesis">"Impunity is a leash, not a shield."</p>
+        </div>
+        <div class="mechanism">
+          <div class="mechanism-step">
+            <div class="step-label">Mechanism</div>
+            <p class="step-text">The regime permits elites—judges, prosecutors, security officials—to engage in illicit enrichment. Surveillance apparatus records but does not prosecute.</p>
+          </div>
+          <div class="mechanism-step">
+            <div class="step-label">Reinforcement</div>
+            <p class="step-text">Legal code altered to protect elites from external justice (the "Partskhaladze Precedent").</p>
+          </div>
+          <div class="mechanism-step">
+            <div class="step-label">Lock-in</div>
+            <p class="step-text">Creates a Protection Trap. Elites are safe from the West but totally vulnerable to the regime. Their freedom depends entirely on the informal ruler remaining in power.</p>
+          </div>
+        </div>
+        <div class="implication">
+          <div class="implication-label">Strategic Implication</div>
+          <p class="implication-text">The judiciary is not "broken"—it is functioning exactly as designed: to bind the fate of judges to the fate of the ruler.</p>
+        </div>
+      </div>
+
+      <div class="detail-panel" id="panel-spiral">
+        <div class="detail-header">
+          <div class="detail-label">Geopolitical Loop</div>
+          <h3 class="detail-title" style="color: var(--accent-spiral);">The Autocratic Spiral</h3>
+          <p class="detail-thesis">"Isolation drives integration with the authoritarian bloc."</p>
+        </div>
+        <div class="mechanism">
+          <div class="mechanism-step">
+            <div class="step-label">Mechanism</div>
+            <p class="step-text">To protect domestic loops, the regime enacts illiberal laws (Foreign Agents Law) to suppress scrutiny.</p>
+          </div>
+          <div class="mechanism-step">
+            <div class="step-label">Reaction</div>
+            <p class="step-text">The West responds with conditionality—freezing EU accession, threatening visa bans, pausing aid.</p>
+          </div>
+          <div class="mechanism-step">
+            <div class="step-label">Lock-in</div>
+            <p class="step-text">To survive isolation, regime pivots to "unconditional capital"—China (Anaklia Port) and Russia (trade rents). This support requires further authoritarian consolidation, provoking more Western isolation.</p>
+          </div>
+        </div>
+        <div class="implication">
+          <div class="implication-label">Strategic Implication</div>
+          <p class="implication-text">Western pressure without an off-ramp pushes the country faster into the orbit of Moscow and Beijing.</p>
+        </div>
+      </div>
+
+      <div class="detail-panel" id="panel-demob">
+        <div class="detail-header">
+          <div class="detail-label">Societal Loop</div>
+          <h3 class="detail-title" style="color: var(--accent-demob);">The Demobilization Cycle</h3>
+          <p class="detail-thesis">"The goal is not love; the goal is apathy."</p>
+        </div>
+        <div class="mechanism">
+          <div class="mechanism-step">
+            <div class="step-label">Mechanism</div>
+            <p class="step-text">The "Propaganda Economy" floods information space with confusing, high-fear narratives. The "Global War Party" conspiracy suggests opposition leads to catastrophic war.</p>
+          </div>
+          <div class="mechanism-step">
+            <div class="step-label">Reinforcement</div>
+            <p class="step-text">The "Underworld Contract" uses organized crime figures (titushky) to raise the physical cost of objection. Police stand back.</p>
+          </div>
+          <div class="mechanism-step">
+            <div class="step-label">Lock-in</div>
+            <p class="step-text">Faced with confusion and physical risk, citizens retreat into private survivalism. Apathy lowers governance costs, allowing more investment in the extraction loop.</p>
+          </div>
+        </div>
+        <div class="implication">
+          <div class="implication-label">Strategic Implication</div>
+          <p class="implication-text">The antidote is not just "fact-checking" but restoring agency—showing citizens that participation can alter outcomes.</p>
+        </div>
+      </div>
+
+      <div class="detail-panel" id="panel-hub">
+        <div class="detail-header">
+          <div class="detail-label">Central Node</div>
+          <h3 class="detail-title">The Informal Ruler</h3>
+          <p class="detail-thesis">"All loops originate from and return to this center."</p>
+        </div>
+        <div class="mechanism">
+          <div class="mechanism-step">
+            <div class="step-label">The Single Point of Failure</div>
+            <p class="step-text">The system's resilience lies in its interconnectivity. When one loop is pressured, others compensate. However, it relies entirely on one belief: that the informal ruler is inevitable.</p>
+          </div>
+          <div class="mechanism-step">
+            <div class="step-label">Breaking the Machine</div>
+            <p class="step-text">Once that inevitability is punctured—by mass protest, external shock, or elite defection—the loops can reverse. The hostage, realizing the jailer is weak, may decide to open the door.</p>
+          </div>
+        </div>
+        <div class="implication">
+          <div class="implication-label">The Core Thesis</div>
+          <p class="implication-text">"State capture is not the imposition of will from above, but the construction of a self-enforcing architecture of complicity, where survival is conditional on maintaining the oligarchy."</p>
+        </div>
+      </div>
+    </aside>
+  </main>
+
+  <footer>
+    <div>An analytical framework · Not affiliated with any government</div>
+    <div><a href="#">Read the full dossier →</a></div>
+  </footer>
+
+  <script>
+    // Loop data for animations
+    const loops = document.querySelectorAll('.loop, .hub');
+    const panels = document.querySelectorAll('.detail-panel');
+    const placeholder = document.getElementById('placeholder');
+    let activeLoop = null;
+
+    // Click handlers
+    loops.forEach(loop => {
+      loop.addEventListener('click', () => {
+        const loopId = loop.dataset.loop;
+        
+        // Remove active state from all loops
+        loops.forEach(l => l.classList.remove('active'));
+        
+        // Add active state to clicked loop
+        loop.classList.add('active');
+        
+        // Hide placeholder
+        placeholder.style.display = 'none';
+        
+        // Hide all panels
+        panels.forEach(p => p.classList.remove('visible'));
+        
+        // Show corresponding panel
+        const panel = document.getElementById(`panel-${loopId}`);
+        if (panel) {
+          setTimeout(() => panel.classList.add('visible'), 50);
+        }
+        
+        activeLoop = loopId;
+      });
+    });
+
+    // Particle animation system
+    class Particle {
+      constructor(loop, color) {
+        this.loop = loop;
+        this.color = color;
+        this.element = document.createElement('div');
+        this.element.className = 'particle';
+        this.element.style.background = color;
+        this.element.style.boxShadow = `0 0 6px ${color}`;
+        
+        const machine = document.querySelector('.machine');
+        machine.appendChild(this.element);
+        
+        this.angle = Math.random() * Math.PI * 2;
+        this.speed = 0.008 + Math.random() * 0.004;
+        this.radius = 60;
+        this.centerX = 0;
+        this.centerY = 0;
+        
+        this.updateCenter();
+        this.animate();
+      }
+      
+      updateCenter() {
+        const rect = this.loop.getBoundingClientRect();
+        const machineRect = document.querySelector('.machine').getBoundingClientRect();
+        this.centerX = rect.left - machineRect.left + rect.width / 2;
+        this.centerY = rect.top - machineRect.top + rect.height / 2;
+      }
+      
+      animate() {
+        this.angle += this.speed;
+        const x = this.centerX + Math.cos(this.angle) * this.radius;
+        const y = this.centerY + Math.sin(this.angle) * this.radius;
+        
+        this.element.style.left = `${x}px`;
+        this.element.style.top = `${y}px`;
+        
+        requestAnimationFrame(() => this.animate());
+      }
+    }
+
+    // Create particles for each loop
+    const loopConfigs = [
+      { selector: '.loop-complicity', color: 'var(--accent-complicity)', count: 3 },
+      { selector: '.loop-hostage', color: 'var(--accent-hostage)', count: 3 },
+      { selector: '.loop-spiral', color: 'var(--accent-spiral)', count: 3 },
+      { selector: '.loop-demob', color: 'var(--accent-demob)', count: 3 },
+    ];
+
+    loopConfigs.forEach(config => {
+      const loop = document.querySelector(config.selector);
+      const computedColor = getComputedStyle(document.documentElement)
+        .getPropertyValue(config.color.replace('var(', '').replace(')', ''));
+      
+      for (let i = 0; i < config.count; i++) {
+        new Particle(loop, computedColor.trim() || config.color);
+      }
+    });
+
+    // Update particle centers on resize
+    window.addEventListener('resize', () => {
+      // Particles will update on next frame
+    });
+  </script>
+</body>
+</html>

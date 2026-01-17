@@ -1,0 +1,9 @@
+{
+  "name": "architecture-of-complicity",
+  "version": "1.0.0",
+  "description": "Interactive visualization of state capture feedback loops",
+  "scripts": {
+    "dev": "npx serve .",
+    "start": "npx serve ."
+  }
+}
