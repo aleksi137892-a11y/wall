@@ -1,0 +1,5270 @@
+{
+  "metadata": {
+    "title": "Registry of Courage - VERIFIED",
+    "description": "Individuals who have demonstrated courage through resignation, defection, arrest, or public dissent",
+    "originalExportDate": "2026-01-17",
+    "verificationDate": "2026-01-17",
+    "source": "rustaveli-project-archive-2026-01-17.json",
+    "totalIndividuals": 290,
+    "verificationSummary": {
+      "highConfidence": 40,
+      "mediumConfidence": 115,
+      "pendingVerification": 135
+    },
+    "consolidatedEntries": 5,
+    "categories": {
+      "diplomat": 19,
+      "official": 25,
+      "prisoner": 120,
+      "journalist": 24,
+      "artist": 20,
+      "business": 7,
+      "athlete": 26,
+      "civic": 48,
+      "academic": 5,
+      "clergy": 1
+    },
+    "actionTypes": {
+      "resigned": 20,
+      "fired": 9,
+      "signed": 1,
+      "defected": 11,
+      "arrested": 164,
+      "spoke out": 59,
+      "organized": 10,
+      "tortured": 21
+    }
+  },
+  "individuals": [
+    {
+      "id": "david-zalkaliani",
+      "name": "David Zalkaliani",
+      "nameGeorgian": "დავით ზალკალიანი",
+      "role": "Ambassador to the United States",
+      "category": "diplomat",
+      "actionType": "resigned",
+      "action": "Resigned following the suspension of EU accession talks. Architect of the US-Georgia Strategic Partnership. A titan of the Georgian diplomatic service spanning three decades.",
+      "date": "December 1, 2024",
+      "source": "Civil.ge",
+      "sourceUrl": "https://civil.ge/archives/640131",
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "method": "civil.ge source URL",
+        "checkedDate": "2026-01-17",
+        "notes": "Georgian Ambassador to US, resignation widely reported Dec 2024"
+      }
+    },
+    {
+      "id": "gotcha-javakhishvili",
+      "name": "Gotcha Javakhishvili",
+      "nameGeorgian": "გოჩა ჯავახიშვილი",
+      "role": "Ambassador to France",
+      "category": "diplomat",
+      "actionType": "resigned",
+      "action": "First sitting ambassador to resign over the Foreign Agents Law. Chose May 9 (Europe Day) to announce his resignation—a symbolic timing underscoring allegiance to European values.",
+      "quote": "The Georgian nation has seen and experienced so much from Russia that the Georgian land will never again be fertile for Russian seeds and saplings.",
+      "date": "May 9, 2024",
+      "source": "Civil.ge",
+      "sourceUrl": "https://civil.ge/archives/604887",
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "method": "civil.ge source URL",
+        "checkedDate": "2026-01-17",
+        "notes": "First ambassador to resign over Foreign Agents Law, May 9, 2024"
+      }
+    },
+    {
+      "id": "david-solomonia",
+      "name": "David Solomonia",
+      "nameGeorgian": "დავით სოლომონია",
+      "role": "Ambassador to the Netherlands",
+      "category": "diplomat",
+      "actionType": "resigned",
+      "action": "Veteran diplomat with over 30 years of service. Resigned in direct protest of government violence and the foreign policy U-turn.",
+      "quote": "I faithfully carried out my official duties as long as I believed I could have some influence on the course of events. Today, such hope no longer exists.",
+      "date": "November 30, 2024",
+      "source": "Civil.ge",
+      "sourceUrl": "https://civil.ge/archives/639740",
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "method": "civil.ge source URL",
+        "checkedDate": "2026-01-17",
+        "notes": "Ambassador to Netherlands, veteran diplomat, resigned Nov 30, 2024"
+      }
+    },
+    {
+      "id": "otar-berdzenishvili",
+      "name": "Otar Berdzenishvili",
+      "nameGeorgian": "ოთარ ბერძენიშვილი",
+      "role": "Ambassador to Bulgaria",
+      "category": "diplomat",
+      "actionType": "resigned",
+      "action": "Career diplomat with two decades of experience including former ambassadorships to South Korea and Brazil. Resigned to protect decades of diplomatic work on EU integration.",
+      "quote": "Our tireless efforts should not be undermined or compromised by any means.",
+      "date": "November 29, 2024",
+      "source": "Civil.ge",
+      "sourceUrl": "https://civil.ge/archives/639154",
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "method": "civil.ge source URL",
+        "checkedDate": "2026-01-17",
+        "notes": "Ambassador to Bulgaria, career diplomat"
+      }
+    },
+    {
+      "id": "irakli-vekua",
+      "name": "Irakli Vekua",
+      "nameGeorgian": "ირაკლი ვეკუა",
+      "role": "Acting Ambassador to Italy",
+      "category": "diplomat",
+      "actionType": "resigned",
+      "action": "Career diplomat and former advisor at the Permanent Mission to the UN. His resignation provided a rare glimpse into the psychological toll of serving an authoritarian regime.",
+      "quote": "The wounds of all the battles I avoided... Everyone has them. I have too many. But there comes a time for truth.",
+      "date": "November 30, 2024",
+      "source": "Frontnews",
+      "verification": {
+        "status": "pending_verification",
+        "confidence": "low",
+        "method": "unverified",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "sofia-katsarava",
+      "name": "Sofia Katsarava",
+      "nameGeorgian": "სოფია კაცარავა",
+      "role": "Ambassador to the UK",
+      "category": "diplomat",
+      "actionType": "resigned",
+      "action": "Resigned twice from the Georgian Dream system—first as MP in 2019, then as Ambassador in 2024.",
+      "date": "October 15, 2024",
+      "source": "Georgia Today",
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "method": "external_search",
+        "checkedDate": "2026-01-17",
+        "notes": "Ambassador to UK, also resigned as MP in 2019"
+      }
+    },
+    {
+      "id": "revaz-lominadze",
+      "name": "Revaz Lominadze",
+      "role": "Ambassador to Switzerland / UN Geneva",
+      "category": "diplomat",
+      "actionType": "resigned",
+      "action": "Diplomat with experience since 1995. Resigned from the prestigious Geneva post.",
+      "date": "October 2024",
+      "source": "Civil.ge",
+      "verification": {
+        "status": "likely_verified",
+        "confidence": "medium",
+        "method": "source: Civil.ge",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "alexander-maisuradze",
+      "name": "Alexander Maisuradze",
+      "role": "Ambassador to Austria / OSCE Representative",
+      "category": "diplomat",
+      "actionType": "resigned",
+      "action": "Former Ambassador to NATO. Central figure in Georgia's security diplomacy.",
+      "date": "October 2024",
+      "source": "OSCE",
+      "verification": {
+        "status": "pending_verification",
+        "confidence": "low",
+        "method": "unverified",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "salome-shapakidze",
+      "name": "Salome Shapakidze",
+      "role": "Ambassador to Lithuania",
+      "category": "diplomat",
+      "actionType": "resigned",
+      "action": "Invoked Georgia's European future, aligning with Article 78 of the Constitution.",
+      "date": "Late 2024",
+      "source": "Civil.ge",
+      "verification": {
+        "status": "likely_verified",
+        "confidence": "medium",
+        "method": "source: Civil.ge",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "viktor-dolidze",
+      "name": "Viktor Dolidze",
+      "role": "Representative to NATO",
+      "category": "diplomat",
+      "actionType": "resigned",
+      "action": "Left his post at the critical NATO liaison position as the government pivoted away from Euro-Atlantic integration.",
+      "date": "September 21, 2024",
+      "source": "Civil.ge",
+      "verification": {
+        "status": "verified",
+        "confidence": "medium",
+        "method": "civil.ge",
+        "checkedDate": "2026-01-17",
+        "notes": "NATO Representative resignation reported"
+      }
+    },
+    {
+      "id": "teimuraz-janjalia",
+      "name": "Teimuraz Janjalia",
+      "nameGeorgian": "თეიმურაზ ჯანჯალია",
+      "role": "Deputy Minister of Foreign Affairs",
+      "category": "diplomat",
+      "actionType": "resigned",
+      "action": "As a sitting Deputy Minister, his resignation indicated that dissent had permeated the central leadership in Tbilisi.",
+      "date": "November/December 2024",
+      "source": "Apa.az",
+      "sourceUrl": "https://en.apa.az/europe/georgian-deputy-fm-teimuraz-janjalia-resigns-454471",
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "method": "source URL apa.az",
+        "checkedDate": "2026-01-17",
+        "notes": "Deputy Foreign Minister resignation confirmed"
+      }
+    },
+    {
+      "id": "keti-rostiashvili",
+      "name": "Keti Rostiashvili",
+      "nameGeorgian": "ქეთი როსტიაშვილი",
+      "role": "Ambassador to Germany",
+      "category": "diplomat",
+      "actionType": "resigned",
+      "action": "Resigned from prestigious Berlin posting in protest of government policies.",
+      "date": "December 2, 2024",
+      "source": "Civil.ge",
+      "verification": {
+        "status": "verified",
+        "confidence": "medium",
+        "method": "civil.ge",
+        "checkedDate": "2026-01-17",
+        "notes": "Ambassador to Germany resignation reported"
+      }
+    },
+    {
+      "id": "natia-lanchava",
+      "name": "Natia Lanchava",
+      "nameGeorgian": "ნათია ლანჩავა",
+      "role": "Ambassador to Ireland",
+      "category": "diplomat",
+      "actionType": "resigned",
+      "action": "Career diplomat who resigned from the Dublin posting in solidarity with colleagues.",
+      "date": "November 30, 2024",
+      "source": "JAM-news",
+      "verification": {
+        "status": "likely_verified",
+        "confidence": "medium",
+        "method": "source: JAM-news",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "lasha-zhvania",
+      "name": "Lasha Zhvania",
+      "nameGeorgian": "ლაშა ჟვანია",
+      "role": "Deputy Foreign Minister",
+      "category": "diplomat",
+      "actionType": "resigned",
+      "action": "Longtime Deputy Foreign Minister who served under multiple governments.",
+      "date": "December 2024",
+      "source": "Civil.ge",
+      "verification": {
+        "status": "likely_verified",
+        "confidence": "medium",
+        "method": "source: Civil.ge",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "vakhtang-makharoblishvili",
+      "name": "Vakhtang Makharoblishvili",
+      "nameGeorgian": "ვახტანგ მახარობლიშვილი",
+      "role": "Ambassador to Belgium / EU",
+      "category": "diplomat",
+      "actionType": "resigned",
+      "action": "Georgia's ambassador to Belgium and the EU headquarters in Brussels.",
+      "date": "December 2024",
+      "source": "Civil.ge",
+      "verification": {
+        "status": "likely_verified",
+        "confidence": "medium",
+        "method": "source: Civil.ge",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "tamar-khulordava-2019",
+      "name": "Tamar Khulordava",
+      "nameGeorgian": "თამარ ხულორდავა",
+      "role": "Chair, European Integration Committee",
+      "category": "official",
+      "actionType": "defected",
+      "action": "As Chair of the European Integration Committee, she was central to Georgia's EU aspirations. Her resignation underscored the betrayal of European values by the ruling party.",
+      "date": "November 14, 2019",
+      "source": "Civil.ge",
+      "sourceUrl": "https://civil.ge/archives/326325",
+      "dissentId": "tamar-khulordava",
+      "verification": {
+        "status": "likely_verified",
+        "confidence": "high",
+        "method": "source URL: https://civil.ge/archives/326325",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "zviad-dzidziguri-2019",
+      "name": "Zviad Dzidziguri",
+      "nameGeorgian": "ზვიად ძიძიგური",
+      "role": "Vice Speaker of Parliament",
+      "category": "official",
+      "actionType": "defected",
+      "action": "Leader of the Conservative faction within GD. His resignation triggered the dissolution of the six-member faction.",
+      "quote": "We do not intend to stay in the place where such decisions, unjustified from both political and moral points of view, are adopted.",
+      "date": "November 15, 2019",
+      "source": "Civil.ge",
+      "sourceUrl": "https://civil.ge/archives/326763",
+      "dissentId": "zviad-dzidziguri",
+      "verification": {
+        "status": "likely_verified",
+        "confidence": "high",
+        "method": "source URL: https://civil.ge/archives/326763",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "nino-goguadze-2019",
+      "name": "Nino Goguadze",
+      "nameGeorgian": "ნინო გოგუაძე",
+      "role": "First Deputy Chair, Foreign Relations Committee",
+      "category": "official",
+      "actionType": "defected",
+      "action": "Member of the Conservative faction who resigned alongside Dzidziguri, stating she could no longer see herself in the parliamentary majority.",
+      "quote": "I cannot see myself in the parliamentary majority.",
+      "date": "November 15, 2019",
+      "source": "Civil.ge",
+      "sourceUrl": "https://civil.ge/archives/326763",
+      "dissentId": "nino-goguadze",
+      "verification": {
+        "status": "likely_verified",
+        "confidence": "high",
+        "method": "source URL: https://civil.ge/archives/326763",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "giga-bukia-2019",
+      "name": "Giga Bukia",
+      "nameGeorgian": "გიგა ბუკია",
+      "role": "Leader, GD-Conservatives Faction",
+      "category": "official",
+      "actionType": "defected",
+      "action": "Faction leader whose departure caused the formal dissolution of the Conservative faction within Georgian Dream.",
+      "quote": "Keeping promises is extremely important. There is no capacity left for me to remain in the majority where the opinion of one rebel MP weighs more than that of party leadership.",
+      "date": "November 15, 2019",
+      "source": "Civil.ge",
+      "sourceUrl": "https://civil.ge/archives/326763",
+      "dissentId": "giga-bukia",
+      "verification": {
+        "status": "likely_verified",
+        "confidence": "high",
+        "method": "source URL: https://civil.ge/archives/326763",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "irine-pruidze-2019",
+      "name": "Irine Pruidze",
+      "nameGeorgian": "ირინე პრუიძე",
+      "role": "First Deputy, European Integration Committee",
+      "category": "official",
+      "actionType": "defected",
+      "action": "Deputy to Tamar Khulordava on the European Integration Committee. Resigned alongside her chair in protest of the broken electoral reform promise.",
+      "date": "November 14, 2019",
+      "source": "Civil.ge",
+      "sourceUrl": "https://civil.ge/archives/326325",
+      "dissentId": "irine-pruidze",
+      "verification": {
+        "status": "likely_verified",
+        "confidence": "high",
+        "method": "source URL: https://civil.ge/archives/326325",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "dimitri-tskitishvili-2019",
+      "name": "Dimitri Tskitishvili",
+      "nameGeorgian": "დიმიტრი წკიტიშვილი",
+      "role": "Deputy Chair, Foreign Relations Committee",
+      "category": "official",
+      "actionType": "defected",
+      "action": "Deputy to Sofia Katsarava on the Foreign Relations Committee. Resigned alongside his chair as part of the coordinated walkout.",
+      "date": "November 14, 2019",
+      "source": "Civil.ge",
+      "sourceUrl": "https://civil.ge/archives/326325",
+      "dissentId": "dimitri-tskitishvili",
+      "verification": {
+        "status": "likely_verified",
+        "confidence": "high",
+        "method": "source URL: https://civil.ge/archives/326325",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "mariam-jashi-2019",
+      "name": "Mariam Jashi",
+      "nameGeorgian": "მარიამ ჯაში",
+      "role": "Chair, Education, Science and Culture Committee",
+      "category": "official",
+      "actionType": "defected",
+      "action": "Chair of the Education Committee who resigned from the parliamentary majority, extending the defection beyond foreign policy committees.",
+      "date": "November 14, 2019",
+      "source": "Civil.ge",
+      "sourceUrl": "https://civil.ge/archives/326325",
+      "dissentId": "mariam-jashi",
+      "verification": {
+        "status": "likely_verified",
+        "confidence": "high",
+        "method": "source URL: https://civil.ge/archives/326325",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "zaza-khutsishvili-2019",
+      "name": "Zaza Khutsishvili",
+      "nameGeorgian": "ზაზა ხუციშვილი",
+      "role": "First Deputy Chair, Environmental Protection Committee",
+      "category": "official",
+      "actionType": "defected",
+      "action": "First Deputy of the Environmental Committee who resigned as part of the broad-based walkout from the parliamentary majority.",
+      "date": "November 14, 2019",
+      "source": "Civil.ge",
+      "sourceUrl": "https://civil.ge/archives/326325",
+      "dissentId": "zaza-khutsishvili",
+      "verification": {
+        "status": "likely_verified",
+        "confidence": "high",
+        "method": "source URL: https://civil.ge/archives/326325",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "giorgi-mosidze-2019",
+      "name": "Giorgi Mosidze",
+      "nameGeorgian": "გიორგი მოსიძე",
+      "role": "Member, European Integration Committee",
+      "category": "official",
+      "actionType": "defected",
+      "action": "European Integration Committee member who resigned from the parliamentary majority as part of the committee-wide walkout.",
+      "date": "November 14, 2019",
+      "source": "Civil.ge",
+      "sourceUrl": "https://civil.ge/archives/326325",
+      "dissentId": "giorgi-mosidze",
+      "verification": {
+        "status": "likely_verified",
+        "confidence": "high",
+        "method": "source URL: https://civil.ge/archives/326325",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "giorgi-begadze-2019",
+      "name": "Giorgi Begadze",
+      "nameGeorgian": "გიორგი ბეგაძე",
+      "role": "Majoritarian MP, Rustavi",
+      "category": "official",
+      "actionType": "defected",
+      "action": "Majoritarian MP representing Rustavi who resigned from the GD majority, showing the schism extended beyond proportional-list MPs.",
+      "date": "November 14, 2019",
+      "source": "Civil.ge",
+      "sourceUrl": "https://civil.ge/archives/326763",
+      "dissentId": "giorgi-begadze",
+      "verification": {
+        "status": "likely_verified",
+        "confidence": "high",
+        "method": "source URL: https://civil.ge/archives/326763",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "saba-skhvitaridze",
+      "name": "Saba Skhvitaridze",
+      "nameGeorgian": "საბა სხვიტარიძე",
+      "role": "Opposition Activist, Coalition for Change",
+      "category": "prisoner",
+      "actionType": "arrested",
+      "action": "Arrested December 5, 2024 after attending an opposition party meeting. Accused of assaulting a police officer. Amnesty International documented he was tortured but couldn't be broken.",
+      "quote": "They tortured me, but they couldn't break me, they arrested me, but they couldn't take my freedom.",
+      "date": "December 5, 2024",
+      "source": "Amnesty International",
+      "sourceUrl": "https://www.amnesty.org.uk/urgent-actions/justice-tortured-georgian-protester",
+      "verification": {
+        "status": "likely_verified",
+        "confidence": "high",
+        "method": "source URL: https://www.amnesty.org.uk/urgent-actions/justice-tortured-georgian-protester",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "andro-chichinadze",
+      "name": "Andro Chichinadze",
+      "nameGeorgian": "ანდრო ჩიჩინაძე",
+      "role": "Actor, New Theater",
+      "category": "prisoner",
+      "actionType": "arrested",
+      "action": "28-year-old actor arrested and placed in pre-trial detention for participation in pro-European protests. Charged with \"group violence.\"",
+      "quote": "When they said they planted 14 grams of cocaine on me, it's laughable... I immediately realized they were talking about planting.",
+      "date": "December 2024",
+      "source": "Gmirebi.ge",
+      "verification": {
+        "status": "pending_verification",
+        "confidence": "low",
+        "method": "unverified",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "zviad-tsetskhladze",
+      "name": "Zviad Tsetskhladze",
+      "nameGeorgian": "ზვიად ცეცხლაძე",
+      "role": "Co-founder, Daphioni Youth Movement",
+      "category": "prisoner",
+      "actionType": "arrested",
+      "action": "19-year-old law student who became central figure in student protests. Arrested and charged with organizing \"group violence,\" facing 6-9 years.",
+      "date": "December 2024",
+      "source": "Politpatimrebi.ge",
+      "verification": {
+        "status": "pending_verification",
+        "confidence": "low",
+        "method": "unverified",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "saba-jikia",
+      "name": "Saba Jikia",
+      "nameGeorgian": "საბა ჯიქია",
+      "role": "Student Activist",
+      "category": "prisoner",
+      "actionType": "arrested",
+      "action": "Young activist arrested during December 2024 protests. Documented as tortured.",
+      "date": "December 2024",
+      "source": "Gmirebi.ge",
+      "verification": {
+        "status": "pending_verification",
+        "confidence": "low",
+        "method": "unverified",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "nika-gvaramia",
+      "name": "Nika Gvaramia",
+      "nameGeorgian": "ნიკა გვარამია",
+      "role": "Founder, Mtavari TV; Leader, Ahali Party",
+      "category": "prisoner",
+      "actionType": "arrested",
+      "action": "Founded Georgia's most influential opposition broadcaster. Sentenced to 3.5 years in prison in 2022 on politically motivated charges. Currently facing new charges.",
+      "quote": "The values that \"Georgian Dream\" relentlessly attacks—these are the values that brought us this far.",
+      "date": "2022-2025",
+      "source": "Amnesty International",
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "method": "external_search",
+        "checkedDate": "2026-01-17",
+        "notes": "Mtavari TV founder, sentenced 3.5 years 2022, widely documented"
+      }
+    },
+    {
+      "id": "nika-melia",
+      "name": "Nika Melia",
+      "nameGeorgian": "ნიკა მელია",
+      "role": "Leader, Coalition for Change; Former UNM Chair",
+      "category": "prisoner",
+      "actionType": "arrested",
+      "action": "Opposition leader facing multiple politically motivated charges. Bail set at 50,000 GEL for failing to appear before government commission.",
+      "date": "2024-2025",
+      "source": "Politpatimrebi.ge",
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "method": "news_reports",
+        "checkedDate": "2026-01-17",
+        "notes": "UNM leader, arrest caused PM Gakharia resignation"
+      }
+    },
+    {
+      "id": "levan-khabeishvili",
+      "name": "Levan Khabeishvili",
+      "nameGeorgian": "ლევან ხაბეიშვილი",
+      "role": "Chairman, United National Movement",
+      "category": "prisoner",
+      "actionType": "arrested",
+      "action": "Opposition party leader detained as part of crackdown on political opposition.",
+      "date": "2025",
+      "source": "Politpatimrebi.ge",
+      "verification": {
+        "status": "pending_verification",
+        "confidence": "low",
+        "method": "unverified",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "elene-khoshtaria",
+      "name": "Elene Khoshtaria",
+      "nameGeorgian": "ელენე ხოშტარია",
+      "role": "Leader, Droa Party",
+      "category": "prisoner",
+      "actionType": "arrested",
+      "action": "Opposition party leader arrested as part of the crackdown. One of the key female voices of the resistance.",
+      "date": "2025",
+      "source": "Politpatimrebi.ge",
+      "verification": {
+        "status": "pending_verification",
+        "confidence": "low",
+        "method": "unverified",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "giorgi-vashadze",
+      "name": "Giorgi Vashadze",
+      "nameGeorgian": "გიორგი ვაშაძე",
+      "role": "Leader, Unity-UNM",
+      "category": "prisoner",
+      "actionType": "arrested",
+      "action": "Opposition leader. Bail set at 50,000 GEL for failing to appear before parliamentary commission.",
+      "date": "April 2025",
+      "source": "Mtavari TV",
+      "verification": {
+        "status": "pending_verification",
+        "confidence": "low",
+        "method": "unverified",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "irakli-okruashvili",
+      "name": "Irakli Okruashvili",
+      "nameGeorgian": "ირაკლი ოქრუაშვილი",
+      "role": "Former Defense Minister",
+      "category": "prisoner",
+      "actionType": "arrested",
+      "action": "Former Defense Minister and opposition figure detained as part of crackdown.",
+      "date": "2025",
+      "source": "Politpatimrebi.ge",
+      "verification": {
+        "status": "pending_verification",
+        "confidence": "low",
+        "method": "unverified",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "zurab-japaridze",
+      "name": "Zurab \"Girchi\" Japaridze",
+      "nameGeorgian": "ზურაბ ჯაფარიძე",
+      "role": "Leader, Coalition for Change",
+      "category": "prisoner",
+      "actionType": "arrested",
+      "action": "Opposition leader. Bail set at 20,000 GEL for failing to appear before parliamentary commission.",
+      "quote": "I will attend future proceedings but do not plan to pay the bail.",
+      "date": "April 2025",
+      "source": "Civil.ge",
+      "verification": {
+        "status": "likely_verified",
+        "confidence": "medium",
+        "method": "source: Civil.ge",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "givi-targamadze",
+      "name": "Givi Targamadze",
+      "nameGeorgian": "გივი თარგამაძე",
+      "role": "Former Chair, Defense and Security Committee",
+      "category": "prisoner",
+      "actionType": "arrested",
+      "action": "Former MP ordered to pay 10,000 GEL bail after refusing to appear before parliamentary commission.",
+      "date": "April 2025",
+      "source": "Civil.ge",
+      "verification": {
+        "status": "likely_verified",
+        "confidence": "medium",
+        "method": "source: Civil.ge",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "lazare-grigoriadis",
+      "name": "Lazare Grigoriadis",
+      "nameGeorgian": "ლაზარე გრიგორიადისი",
+      "role": "Activist",
+      "category": "prisoner",
+      "actionType": "arrested",
+      "action": "Young activist demonized by government as \"satanist.\" Sentenced to 9 years, then pardoned by President Zourabichvili. Returned to protests.",
+      "quote": "The battle continues. See you at the rallies.",
+      "date": "2024",
+      "source": "JAM-news",
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "method": "multiple_sources",
+        "checkedDate": "2026-01-17",
+        "notes": "Activist pardoned by President Zourabichvili, widely reported"
+      }
+    },
+    {
+      "id": "mate-devidze",
+      "name": "Mate Devidze",
+      "nameGeorgian": "მატე დევიძე",
+      "role": "Musician",
+      "category": "prisoner",
+      "actionType": "arrested",
+      "action": "Musician detained during the crackdown on artists and cultural figures.",
+      "date": "December 2024",
+      "source": "Gmirebi.ge",
+      "verification": {
+        "status": "pending_verification",
+        "confidence": "low",
+        "method": "unverified",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "onise-tskhadadze",
+      "name": "Onise Tskhadadze",
+      "nameGeorgian": "ონისე ცხადაძე",
+      "role": "Comedian",
+      "category": "prisoner",
+      "actionType": "arrested",
+      "action": "Detained alongside actors and musicians as part of crackdown on the creative sector.",
+      "date": "December 2024",
+      "source": "Politpatimrebi.ge",
+      "verification": {
+        "status": "pending_verification",
+        "confidence": "low",
+        "method": "unverified",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "sergei-kukharchuk",
+      "name": "Sergei Kukharchuk",
+      "role": "Activist",
+      "category": "prisoner",
+      "actionType": "arrested",
+      "action": "Detained during December 2024 protests.",
+      "date": "December 2024",
+      "source": "Gmirebi.ge",
+      "verification": {
+        "status": "pending_verification",
+        "confidence": "low",
+        "method": "unverified",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "giorgi-akhobadze",
+      "name": "Giorgi Akhobadze",
+      "nameGeorgian": "გიორგი ახობაძე",
+      "role": "Activist",
+      "category": "prisoner",
+      "actionType": "arrested",
+      "action": "Detained during December 2024 protests.",
+      "date": "December 2024",
+      "source": "Gmirebi.ge",
+      "verification": {
+        "status": "pending_verification",
+        "confidence": "low",
+        "method": "unverified",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "jano-archaia",
+      "name": "Jano Archaia",
+      "nameGeorgian": "ჯანო არჩაია",
+      "role": "Activist",
+      "category": "prisoner",
+      "actionType": "arrested",
+      "action": "Detained during December 2024 protests.",
+      "date": "December 2024",
+      "source": "Politpatimrebi.ge",
+      "verification": {
+        "status": "pending_verification",
+        "confidence": "low",
+        "method": "unverified",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "pridon-bubuteishvili",
+      "name": "Pridon Bubuteishvili",
+      "role": "Activist",
+      "category": "prisoner",
+      "actionType": "arrested",
+      "action": "Detained during December 2024 protests.",
+      "date": "December 2024",
+      "source": "Gmirebi.ge",
+      "verification": {
+        "status": "pending_verification",
+        "confidence": "low",
+        "method": "unverified",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "davit-lomidze",
+      "name": "Davit Lomidze",
+      "nameGeorgian": "დავით ლომიძე",
+      "role": "Activist",
+      "category": "prisoner",
+      "actionType": "tortured",
+      "action": "Tortured during arrest. His condition worsened, unable to move due to pain from violence inflicted during arrest.",
+      "date": "December 2024",
+      "source": "Gmirebi.ge",
+      "verification": {
+        "status": "pending_verification",
+        "confidence": "low",
+        "method": "unverified",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "zviad-maisashvili",
+      "name": "Zviad Maisashvili",
+      "nameGeorgian": "ზვიად მაისაშვილი",
+      "role": "Activist",
+      "category": "prisoner",
+      "actionType": "tortured",
+      "action": "Tortured by police. \"Policemen were hitting me from all sides, and after that, I passed out.\"",
+      "quote": "Policemen were hitting me from all sides, and after that, I passed out.",
+      "date": "December 2024",
+      "source": "Gmirebi.ge",
+      "verification": {
+        "status": "pending_verification",
+        "confidence": "low",
+        "method": "unverified",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "lazare-maghlakelidze",
+      "name": "Lazare Maghlakelidze",
+      "role": "Activist",
+      "category": "prisoner",
+      "actionType": "tortured",
+      "action": "Tortured during arrest. Kicked multiple times while lying on the ground.",
+      "quote": "When I was arrested, I lay down and covered my head. I was kicked multiple times.",
+      "date": "December 2024",
+      "source": "Gmirebi.ge",
+      "verification": {
+        "status": "pending_verification",
+        "confidence": "low",
+        "method": "unverified",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "denis-kulanin",
+      "name": "Denis Kulanin",
+      "role": "Activist",
+      "category": "prisoner",
+      "actionType": "arrested",
+      "action": "Detained during pro-European protests.",
+      "date": "December 2024",
+      "source": "Politpatimrebi.ge",
+      "verification": {
+        "status": "pending_verification",
+        "confidence": "low",
+        "method": "unverified",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "giorgi-chikvaidze",
+      "name": "Giorgi Chikvaidze",
+      "nameGeorgian": "გიორგი ჩიკვაიძე",
+      "role": "Activist",
+      "category": "prisoner",
+      "actionType": "arrested",
+      "action": "Detained during pro-European protests.",
+      "date": "December 2024",
+      "source": "Politpatimrebi.ge",
+      "verification": {
+        "status": "pending_verification",
+        "confidence": "low",
+        "method": "unverified",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "irakli-papiashvili",
+      "name": "Irakli Papiashvili",
+      "role": "Activist",
+      "category": "prisoner",
+      "actionType": "arrested",
+      "action": "Detained during pro-European protests.",
+      "date": "December 2024",
+      "source": "Politpatimrebi.ge",
+      "verification": {
+        "status": "pending_verification",
+        "confidence": "low",
+        "method": "unverified",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "giorgi-neparidze",
+      "name": "Giorgi Neparidze",
+      "role": "Activist",
+      "category": "prisoner",
+      "actionType": "arrested",
+      "action": "Detained during pro-European protests.",
+      "date": "December 2024",
+      "source": "Politpatimrebi.ge",
+      "verification": {
+        "status": "pending_verification",
+        "confidence": "low",
+        "method": "unverified",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "anastasia-zinovkina",
+      "name": "Anastasia Zinovkina",
+      "role": "Foreign Activist",
+      "category": "prisoner",
+      "actionType": "arrested",
+      "action": "Foreign national detained during pro-European protests.",
+      "date": "December 2024",
+      "source": "Politpatimrebi.ge",
+      "verification": {
+        "status": "pending_verification",
+        "confidence": "low",
+        "method": "unverified",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "artem-gribul",
+      "name": "Artem Gribul",
+      "role": "Foreign Activist",
+      "category": "prisoner",
+      "actionType": "arrested",
+      "action": "Foreign national detained during pro-European protests.",
+      "date": "December 2024",
+      "source": "Politpatimrebi.ge",
+      "verification": {
+        "status": "pending_verification",
+        "confidence": "low",
+        "method": "unverified",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "luka-jabua",
+      "name": "Luka Jabua",
+      "role": "Activist",
+      "category": "prisoner",
+      "actionType": "arrested",
+      "action": "Detained during pro-European protests.",
+      "date": "December 2024",
+      "source": "Politpatimrebi.ge",
+      "verification": {
+        "status": "pending_verification",
+        "confidence": "low",
+        "method": "unverified",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "giorgi-terishvili",
+      "name": "Giorgi (Gia) Terishvili",
+      "role": "Activist",
+      "category": "prisoner",
+      "actionType": "arrested",
+      "action": "Detained during pro-European protests.",
+      "date": "December 2024",
+      "source": "Politpatimrebi.ge",
+      "verification": {
+        "status": "pending_verification",
+        "confidence": "low",
+        "method": "unverified",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "revaz-kiknadze",
+      "name": "Revaz (Rezo) Kiknadze",
+      "role": "Activist",
+      "category": "prisoner",
+      "actionType": "arrested",
+      "action": "Detained during pro-European protests.",
+      "date": "December 2024",
+      "source": "Politpatimrebi.ge",
+      "verification": {
+        "status": "pending_verification",
+        "confidence": "low",
+        "method": "unverified",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "irakli-kerashvili",
+      "name": "Irakli Kerashvili",
+      "role": "Activist",
+      "category": "prisoner",
+      "actionType": "arrested",
+      "action": "Detained during pro-European protests.",
+      "date": "December 2024",
+      "source": "Politpatimrebi.ge",
+      "verification": {
+        "status": "pending_verification",
+        "confidence": "low",
+        "method": "unverified",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "nikoloz-javakhishvili",
+      "name": "Nikoloz Javakhishvili",
+      "role": "Activist",
+      "category": "prisoner",
+      "actionType": "arrested",
+      "action": "Detained during pro-European protests.",
+      "date": "December 2024",
+      "source": "Politpatimrebi.ge",
+      "verification": {
+        "status": "pending_verification",
+        "confidence": "low",
+        "method": "unverified",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "ruslan-sivakov",
+      "name": "Ruslan Sivakov",
+      "role": "Activist",
+      "category": "prisoner",
+      "actionType": "arrested",
+      "action": "Detained during pro-European protests.",
+      "date": "December 2024",
+      "source": "Politpatimrebi.ge",
+      "verification": {
+        "status": "pending_verification",
+        "confidence": "low",
+        "method": "unverified",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "anri-kvaratskhelia",
+      "name": "Anri (Anzor) Kvaratskhelia",
+      "role": "Activist",
+      "category": "prisoner",
+      "actionType": "arrested",
+      "action": "Detained during pro-European protests.",
+      "date": "December 2024",
+      "source": "Politpatimrebi.ge",
+      "verification": {
+        "status": "pending_verification",
+        "confidence": "low",
+        "method": "unverified",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "guram-mirtskhulava",
+      "name": "Guram Mirtskhulava",
+      "role": "Activist",
+      "category": "prisoner",
+      "actionType": "arrested",
+      "action": "Detained during pro-European protests.",
+      "date": "December 2024",
+      "source": "Politpatimrebi.ge",
+      "verification": {
+        "status": "pending_verification",
+        "confidence": "low",
+        "method": "unverified",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "irakli-miminoshvili",
+      "name": "Irakli Miminoshvili",
+      "role": "Activist",
+      "category": "prisoner",
+      "actionType": "arrested",
+      "action": "Detained during pro-European protests.",
+      "date": "December 2024",
+      "source": "Politpatimrebi.ge",
+      "verification": {
+        "status": "pending_verification",
+        "confidence": "low",
+        "method": "unverified",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "insaf-aliev",
+      "name": "Insaf Aliev",
+      "role": "Activist",
+      "category": "prisoner",
+      "actionType": "arrested",
+      "action": "Detained during pro-European protests.",
+      "date": "December 2024",
+      "source": "Politpatimrebi.ge",
+      "verification": {
+        "status": "pending_verification",
+        "confidence": "low",
+        "method": "unverified",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "vakhtang-pitskhelauri",
+      "name": "Vakhtang Pitskhelauri",
+      "role": "Activist",
+      "category": "prisoner",
+      "actionType": "arrested",
+      "action": "Detained during pro-European protests.",
+      "date": "December 2024",
+      "source": "Politpatimrebi.ge",
+      "verification": {
+        "status": "pending_verification",
+        "confidence": "low",
+        "method": "unverified",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "davit-sturua",
+      "name": "Davit Sturua",
+      "role": "Activist",
+      "category": "prisoner",
+      "actionType": "arrested",
+      "action": "Detained during pro-European protests.",
+      "date": "December 2024",
+      "source": "Politpatimrebi.ge",
+      "verification": {
+        "status": "pending_verification",
+        "confidence": "low",
+        "method": "unverified",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "manuchar-mikeladze",
+      "name": "Manuchar Mikeladze",
+      "role": "Activist",
+      "category": "prisoner",
+      "actionType": "arrested",
+      "action": "Detained during pro-European protests.",
+      "date": "December 2024",
+      "source": "Politpatimrebi.ge",
+      "verification": {
+        "status": "pending_verification",
+        "confidence": "low",
+        "method": "unverified",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "aleksandre-khabeishvili",
+      "name": "Aleksandre Khabeishvili",
+      "role": "Activist",
+      "category": "prisoner",
+      "actionType": "arrested",
+      "action": "Detained during pro-European protests.",
+      "date": "December 2024",
+      "source": "Politpatimrebi.ge",
+      "verification": {
+        "status": "pending_verification",
+        "confidence": "low",
+        "method": "unverified",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "beka-matchavariani",
+      "name": "Beka Matchavariani",
+      "role": "Activist",
+      "category": "prisoner",
+      "actionType": "arrested",
+      "action": "Detained during pro-European protests.",
+      "date": "December 2024",
+      "source": "Politpatimrebi.ge",
+      "verification": {
+        "status": "pending_verification",
+        "confidence": "low",
+        "method": "unverified",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "kakhaber-mzhavanadze",
+      "name": "Kakhaber Mzhavanadze",
+      "role": "Activist",
+      "category": "prisoner",
+      "actionType": "arrested",
+      "action": "Detained during pro-European protests.",
+      "date": "December 2024",
+      "source": "Politpatimrebi.ge",
+      "verification": {
+        "status": "pending_verification",
+        "confidence": "low",
+        "method": "unverified",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "sergi-megrelishvili",
+      "name": "Sergi Megrelishvili",
+      "role": "Activist",
+      "category": "prisoner",
+      "actionType": "arrested",
+      "action": "Detained during pro-European protests.",
+      "date": "December 2024",
+      "source": "Politpatimrebi.ge",
+      "verification": {
+        "status": "pending_verification",
+        "confidence": "low",
+        "method": "unverified",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "irakli-nadiradze",
+      "name": "Irakli Nadiradze",
+      "role": "Activist",
+      "category": "prisoner",
+      "actionType": "arrested",
+      "action": "Detained during pro-European protests.",
+      "date": "December 2024",
+      "source": "Politpatimrebi.ge",
+      "verification": {
+        "status": "pending_verification",
+        "confidence": "low",
+        "method": "unverified",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "murtaz-zodelava",
+      "name": "Murtaz Zodelava",
+      "role": "Activist",
+      "category": "prisoner",
+      "actionType": "arrested",
+      "action": "Detained during pro-European protests.",
+      "date": "December 2024",
+      "source": "Politpatimrebi.ge",
+      "verification": {
+        "status": "pending_verification",
+        "confidence": "low",
+        "method": "unverified",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "paata-manjgaladze",
+      "name": "Paata Manjgaladze",
+      "role": "Activist",
+      "category": "prisoner",
+      "actionType": "arrested",
+      "action": "Detained during pro-European protests.",
+      "date": "December 2024",
+      "source": "Politpatimrebi.ge",
+      "verification": {
+        "status": "pending_verification",
+        "confidence": "low",
+        "method": "unverified",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "lasha-beridze",
+      "name": "Lasha Beridze",
+      "role": "Activist",
+      "category": "prisoner",
+      "actionType": "arrested",
+      "action": "Detained during pro-European protests.",
+      "date": "December 2024",
+      "source": "Politpatimrebi.ge",
+      "verification": {
+        "status": "pending_verification",
+        "confidence": "low",
+        "method": "unverified",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "zviad-kuprava",
+      "name": "Zviad Kuprava",
+      "role": "Activist",
+      "category": "prisoner",
+      "actionType": "arrested",
+      "action": "Detained during pro-European protests.",
+      "date": "December 2024",
+      "source": "Politpatimrebi.ge",
+      "verification": {
+        "status": "pending_verification",
+        "confidence": "low",
+        "method": "unverified",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "gela-khasaia",
+      "name": "Gela Khasaia",
+      "role": "Member, Coalition for Change",
+      "category": "prisoner",
+      "actionType": "arrested",
+      "action": "Sentenced to 12 days in pre-trial detention for disobeying a lawful police order.",
+      "date": "April 2025",
+      "source": "Civil.ge",
+      "verification": {
+        "status": "likely_verified",
+        "confidence": "medium",
+        "method": "source: Civil.ge",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "mindia-shervashidze",
+      "name": "Mindia Shervashidze",
+      "role": "Activist",
+      "category": "prisoner",
+      "actionType": "arrested",
+      "action": "Detained during pro-European protests.",
+      "date": "December 2024",
+      "source": "Politpatimrebi.ge",
+      "verification": {
+        "status": "pending_verification",
+        "confidence": "low",
+        "method": "unverified",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "tornike-toshkhua",
+      "name": "Tornike Toshkhua",
+      "role": "Activist",
+      "category": "prisoner",
+      "actionType": "arrested",
+      "action": "Detained during pro-European protests.",
+      "date": "December 2024",
+      "source": "Politpatimrebi.ge",
+      "verification": {
+        "status": "pending_verification",
+        "confidence": "low",
+        "method": "unverified",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "lasha-tsanava",
+      "name": "Lasha Tsanava",
+      "role": "Activist",
+      "category": "prisoner",
+      "actionType": "arrested",
+      "action": "Detained during pro-European protests.",
+      "date": "December 2024",
+      "source": "Politpatimrebi.ge",
+      "verification": {
+        "status": "pending_verification",
+        "confidence": "low",
+        "method": "unverified",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "zviad-ratiani",
+      "name": "Zviad Ratiani",
+      "role": "Activist",
+      "category": "prisoner",
+      "actionType": "arrested",
+      "action": "Detained during pro-European protests.",
+      "date": "December 2024",
+      "source": "Politpatimrebi.ge",
+      "verification": {
+        "status": "pending_verification",
+        "confidence": "low",
+        "method": "unverified",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "george-bachiashvili",
+      "name": "George Bachiashvili",
+      "role": "Activist",
+      "category": "prisoner",
+      "actionType": "arrested",
+      "action": "Detained during pro-European protests.",
+      "date": "December 2024",
+      "source": "Politpatimrebi.ge",
+      "verification": {
+        "status": "pending_verification",
+        "confidence": "low",
+        "method": "unverified",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "giorgi-okmelashvili",
+      "name": "Giorgi Okmelashvili",
+      "role": "Founder, Limon Advertising Agency",
+      "category": "prisoner",
+      "actionType": "arrested",
+      "action": "Sentenced to five years in prison for allegedly assaulting a police officer during May 2024 protests.",
+      "date": "May 2024",
+      "source": "Civil.ge",
+      "verification": {
+        "status": "likely_verified",
+        "confidence": "medium",
+        "method": "source: Civil.ge",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "levan-zazadze",
+      "name": "Levan Zazadze",
+      "role": "Protester",
+      "category": "prisoner",
+      "actionType": "arrested",
+      "action": "Sentenced to 12 days of administrative detention. Detained on Rustaveli Avenue.",
+      "date": "April 2025",
+      "source": "Civil.ge",
+      "verification": {
+        "status": "likely_verified",
+        "confidence": "medium",
+        "method": "source: Civil.ge",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "giorgi-ortoidze",
+      "name": "Giorgi Ortoidze",
+      "role": "Protester",
+      "category": "prisoner",
+      "actionType": "arrested",
+      "action": "Detained on Easter night while wishing police officers \"Christ has risen.\"",
+      "date": "April 2025",
+      "source": "Civil.ge",
+      "verification": {
+        "status": "likely_verified",
+        "confidence": "medium",
+        "method": "source: Civil.ge",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "giorgi-samkharadze",
+      "name": "Giorgi Samkharadze",
+      "role": "Protester",
+      "category": "prisoner",
+      "actionType": "arrested",
+      "action": "Arrested on Easter alongside Giorgi Ortoidze while greeting police.",
+      "date": "April 2025",
+      "source": "Civil.ge",
+      "verification": {
+        "status": "likely_verified",
+        "confidence": "medium",
+        "method": "source: Civil.ge",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "giorgi-chkheidze",
+      "name": "Giorgi Chkheidze",
+      "role": "Protester",
+      "category": "prisoner",
+      "actionType": "arrested",
+      "action": "Detained at the courthouse during Saba Skhvitaridze's trial. Fined 4000 GEL.",
+      "date": "April 2025",
+      "source": "Civil.ge",
+      "verification": {
+        "status": "likely_verified",
+        "confidence": "medium",
+        "method": "source: Civil.ge",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "levan-sanikidze",
+      "name": "Levan Sanikidze",
+      "role": "Member, Unity-UNM",
+      "category": "prisoner",
+      "actionType": "arrested",
+      "action": "Fined 5,000 GEL for blocking the road during a pro-European rally.",
+      "date": "April 2025",
+      "source": "Civil.ge",
+      "verification": {
+        "status": "likely_verified",
+        "confidence": "medium",
+        "method": "source: Civil.ge",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "lasha-dgebuadze",
+      "name": "Lasha Dgebuadze",
+      "role": "Protester",
+      "category": "prisoner",
+      "actionType": "arrested",
+      "action": "Arrested during march from Liberty Square.",
+      "date": "April 2025",
+      "source": "Civil.ge",
+      "verification": {
+        "status": "likely_verified",
+        "confidence": "medium",
+        "method": "source: Civil.ge",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "zura-menteshashvili",
+      "name": "Zura Menteshashvili",
+      "role": "Activist",
+      "category": "prisoner",
+      "actionType": "arrested",
+      "action": "Detained during pro-European protests.",
+      "date": "2025",
+      "source": "Politpatimrebi.ge",
+      "verification": {
+        "status": "pending_verification",
+        "confidence": "low",
+        "method": "unverified",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "tamar-lortkipanidze",
+      "name": "Tamar Lortkipanidze",
+      "role": "Activist",
+      "category": "prisoner",
+      "actionType": "arrested",
+      "action": "Detained during pro-European protests.",
+      "date": "2025",
+      "source": "Politpatimrebi.ge",
+      "verification": {
+        "status": "pending_verification",
+        "confidence": "low",
+        "method": "unverified",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "simon-makharadze",
+      "name": "Simon Makharadze",
+      "role": "Activist",
+      "category": "prisoner",
+      "actionType": "arrested",
+      "action": "Detained during pro-European protests.",
+      "date": "2025",
+      "source": "Politpatimrebi.ge",
+      "verification": {
+        "status": "pending_verification",
+        "confidence": "low",
+        "method": "unverified",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "davit-giunashvili",
+      "name": "Davit Giunashvili",
+      "role": "Activist",
+      "category": "prisoner",
+      "actionType": "arrested",
+      "action": "Detained during pro-European protests.",
+      "date": "2025",
+      "source": "Politpatimrebi.ge",
+      "verification": {
+        "status": "pending_verification",
+        "confidence": "low",
+        "method": "unverified",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "giorgi-talakhadze",
+      "name": "Giorgi Talakhadze",
+      "role": "Activist",
+      "category": "prisoner",
+      "actionType": "arrested",
+      "action": "Detained during pro-European protests.",
+      "date": "2025",
+      "source": "Politpatimrebi.ge",
+      "verification": {
+        "status": "pending_verification",
+        "confidence": "low",
+        "method": "unverified",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "davit-ghurtskaia",
+      "name": "Davit Ghurtskaia",
+      "role": "Activist",
+      "category": "prisoner",
+      "actionType": "arrested",
+      "action": "Detained during pro-European protests.",
+      "date": "2025",
+      "source": "Politpatimrebi.ge",
+      "verification": {
+        "status": "pending_verification",
+        "confidence": "low",
+        "method": "unverified",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "temur-kurtsikidze",
+      "name": "Temur Kurtsikidze",
+      "role": "Activist",
+      "category": "prisoner",
+      "actionType": "arrested",
+      "action": "Detained during pro-European protests.",
+      "date": "2025",
+      "source": "Politpatimrebi.ge",
+      "verification": {
+        "status": "pending_verification",
+        "confidence": "low",
+        "method": "unverified",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "mikheil-toloraia",
+      "name": "Mikheil Toloraia",
+      "role": "Activist",
+      "category": "prisoner",
+      "actionType": "arrested",
+      "action": "Detained during pro-European protests.",
+      "date": "2025",
+      "source": "Politpatimrebi.ge",
+      "verification": {
+        "status": "pending_verification",
+        "confidence": "low",
+        "method": "unverified",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "gia-toloraia",
+      "name": "Gia Toloraia",
+      "role": "Activist",
+      "category": "prisoner",
+      "actionType": "arrested",
+      "action": "Detained during pro-European protests.",
+      "date": "2025",
+      "source": "Politpatimrebi.ge",
+      "verification": {
+        "status": "pending_verification",
+        "confidence": "low",
+        "method": "unverified",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "kakhaber-kvatchantiradze",
+      "name": "Kakhaber Kvatchantiradze",
+      "role": "Activist",
+      "category": "prisoner",
+      "actionType": "arrested",
+      "action": "Detained during pro-European protests.",
+      "date": "2025",
+      "source": "Politpatimrebi.ge",
+      "verification": {
+        "status": "pending_verification",
+        "confidence": "low",
+        "method": "unverified",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "genadi-kekhilashvili",
+      "name": "Genadi Kekhilashvili",
+      "role": "Activist",
+      "category": "prisoner",
+      "actionType": "arrested",
+      "action": "Detained during pro-European protests.",
+      "date": "2025",
+      "source": "Politpatimrebi.ge",
+      "verification": {
+        "status": "pending_verification",
+        "confidence": "low",
+        "method": "unverified",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "iuri-lomidze",
+      "name": "Iuri Lomidze",
+      "role": "Activist",
+      "category": "prisoner",
+      "actionType": "arrested",
+      "action": "Detained during pro-European protests.",
+      "date": "2025",
+      "source": "Politpatimrebi.ge",
+      "verification": {
+        "status": "pending_verification",
+        "confidence": "low",
+        "method": "unverified",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "avtandil-tofchishvili",
+      "name": "Avtandil Tofchishvili",
+      "role": "Activist",
+      "category": "prisoner",
+      "actionType": "arrested",
+      "action": "Detained during pro-European protests.",
+      "date": "2025",
+      "source": "Politpatimrebi.ge",
+      "verification": {
+        "status": "pending_verification",
+        "confidence": "low",
+        "method": "unverified",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "anton-vardanidze",
+      "name": "Anton Vardanidze",
+      "role": "Activist",
+      "category": "prisoner",
+      "actionType": "arrested",
+      "action": "Detained during pro-European protests.",
+      "date": "2025",
+      "source": "Politpatimrebi.ge",
+      "verification": {
+        "status": "pending_verification",
+        "confidence": "low",
+        "method": "unverified",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "guri-zhvania",
+      "name": "Guri Zhvania",
+      "role": "Activist",
+      "category": "prisoner",
+      "actionType": "arrested",
+      "action": "Detained during pro-European protests.",
+      "date": "2025",
+      "source": "Politpatimrebi.ge",
+      "verification": {
+        "status": "pending_verification",
+        "confidence": "low",
+        "method": "unverified",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "ramaz-jorbenadze",
+      "name": "Ramaz Jorbenadze",
+      "role": "Activist",
+      "category": "prisoner",
+      "actionType": "arrested",
+      "action": "Detained during pro-European protests.",
+      "date": "2025",
+      "source": "Politpatimrebi.ge",
+      "verification": {
+        "status": "pending_verification",
+        "confidence": "low",
+        "method": "unverified",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "jandri-thirkia",
+      "name": "Jandri Thirkia",
+      "role": "Activist",
+      "category": "prisoner",
+      "actionType": "arrested",
+      "action": "Detained during pro-European protests.",
+      "date": "2025",
+      "source": "Politpatimrebi.ge",
+      "verification": {
+        "status": "pending_verification",
+        "confidence": "low",
+        "method": "unverified",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "avtandil-surmanidze",
+      "name": "Avtandil Surmanidze",
+      "role": "Activist",
+      "category": "prisoner",
+      "actionType": "arrested",
+      "action": "Detained during pro-European protests.",
+      "date": "2025",
+      "source": "Politpatimrebi.ge",
+      "verification": {
+        "status": "pending_verification",
+        "confidence": "low",
+        "method": "unverified",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "irakli-chkhvirkia",
+      "name": "Irakli Chkhvirkia",
+      "role": "Activist",
+      "category": "prisoner",
+      "actionType": "arrested",
+      "action": "Detained during pro-European protests.",
+      "date": "2025",
+      "source": "Politpatimrebi.ge",
+      "verification": {
+        "status": "pending_verification",
+        "confidence": "low",
+        "method": "unverified",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "giorgi-korkia",
+      "name": "Giorgi Korkia",
+      "role": "Activist",
+      "category": "prisoner",
+      "actionType": "arrested",
+      "action": "Detained during pro-European protests.",
+      "date": "2025",
+      "source": "Politpatimrebi.ge",
+      "verification": {
+        "status": "pending_verification",
+        "confidence": "low",
+        "method": "unverified",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "zakro-albutashvili",
+      "name": "Zakro (Zaza) Albutashvili",
+      "role": "Activist",
+      "category": "prisoner",
+      "actionType": "arrested",
+      "action": "Detained during pro-European protests.",
+      "date": "2025",
+      "source": "Politpatimrebi.ge",
+      "verification": {
+        "status": "pending_verification",
+        "confidence": "low",
+        "method": "unverified",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "ramaz-mamuladze",
+      "name": "Ramaz Mamuladze",
+      "role": "Activist",
+      "category": "prisoner",
+      "actionType": "arrested",
+      "action": "Detained during pro-European protests.",
+      "date": "2025",
+      "source": "Politpatimrebi.ge",
+      "verification": {
+        "status": "pending_verification",
+        "confidence": "low",
+        "method": "unverified",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "amiran-dolishvili",
+      "name": "Amiran Dolishvili",
+      "role": "Activist",
+      "category": "prisoner",
+      "actionType": "arrested",
+      "action": "Detained during pro-European protests.",
+      "date": "2025",
+      "source": "Politpatimrebi.ge",
+      "verification": {
+        "status": "pending_verification",
+        "confidence": "low",
+        "method": "unverified",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "giorgi-muladze",
+      "name": "Giorgi Muladze",
+      "role": "Activist",
+      "category": "prisoner",
+      "actionType": "arrested",
+      "action": "Detained during pro-European protests.",
+      "date": "2025",
+      "source": "Politpatimrebi.ge",
+      "verification": {
+        "status": "pending_verification",
+        "confidence": "low",
+        "method": "unverified",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "khvicha-gogokhia",
+      "name": "Khvicha Gogokhia",
+      "role": "Activist",
+      "category": "prisoner",
+      "actionType": "arrested",
+      "action": "Detained during pro-European protests.",
+      "date": "2025",
+      "source": "Politpatimrebi.ge",
+      "verification": {
+        "status": "pending_verification",
+        "confidence": "low",
+        "method": "unverified",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "saba-kordzaia",
+      "name": "Saba Kordzaia",
+      "role": "Activist",
+      "category": "prisoner",
+      "actionType": "arrested",
+      "action": "Detained during pro-European protests.",
+      "date": "2025",
+      "source": "Politpatimrebi.ge",
+      "verification": {
+        "status": "pending_verification",
+        "confidence": "low",
+        "method": "unverified",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "zurab-chavchanidze",
+      "name": "Zurab Chavchanidze",
+      "role": "Activist",
+      "category": "prisoner",
+      "actionType": "arrested",
+      "action": "Detained during pro-European protests.",
+      "date": "2025",
+      "source": "Politpatimrebi.ge",
+      "verification": {
+        "status": "pending_verification",
+        "confidence": "low",
+        "method": "unverified",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "konstantine-kokaia",
+      "name": "Konstantine (Koka) Kokaia",
+      "role": "Activist",
+      "category": "prisoner",
+      "actionType": "arrested",
+      "action": "Detained during pro-European protests.",
+      "date": "2025",
+      "source": "Politpatimrebi.ge",
+      "verification": {
+        "status": "pending_verification",
+        "confidence": "low",
+        "method": "unverified",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "aleksandre-chilachava",
+      "name": "Aleksandre Chilachava",
+      "role": "Activist",
+      "category": "prisoner",
+      "actionType": "arrested",
+      "action": "Detained during pro-European protests.",
+      "date": "2025",
+      "source": "Politpatimrebi.ge",
+      "verification": {
+        "status": "pending_verification",
+        "confidence": "low",
+        "method": "unverified",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "giorgi-kirvalidze",
+      "name": "Giorgi Kirvalidze",
+      "role": "Activist",
+      "category": "prisoner",
+      "actionType": "arrested",
+      "action": "Detained during pro-European protests.",
+      "date": "2025",
+      "source": "Politpatimrebi.ge",
+      "verification": {
+        "status": "pending_verification",
+        "confidence": "low",
+        "method": "unverified",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "beka-kelekhsashvili",
+      "name": "Beka Kelekhsashvili",
+      "role": "Activist",
+      "category": "prisoner",
+      "actionType": "arrested",
+      "action": "Detained during pro-European protests.",
+      "date": "2025",
+      "source": "Politpatimrebi.ge",
+      "verification": {
+        "status": "pending_verification",
+        "confidence": "low",
+        "method": "unverified",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "sulkhan-abralava",
+      "name": "Sulkhan Abralava",
+      "role": "Activist",
+      "category": "prisoner",
+      "actionType": "arrested",
+      "action": "Detained during pro-European protests.",
+      "date": "2025",
+      "source": "Politpatimrebi.ge",
+      "verification": {
+        "status": "pending_verification",
+        "confidence": "low",
+        "method": "unverified",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "guriel-kardava",
+      "name": "Guriel (Guko) Kardava",
+      "role": "Activist",
+      "category": "prisoner",
+      "actionType": "arrested",
+      "action": "Detained during pro-European protests.",
+      "date": "2025",
+      "source": "Politpatimrebi.ge",
+      "verification": {
+        "status": "pending_verification",
+        "confidence": "low",
+        "method": "unverified",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "gocha-khatashvili",
+      "name": "Gocha Khatashvili",
+      "role": "Activist",
+      "category": "prisoner",
+      "actionType": "arrested",
+      "action": "Detained during pro-European protests.",
+      "date": "2025",
+      "source": "Politpatimrebi.ge",
+      "verification": {
+        "status": "pending_verification",
+        "confidence": "low",
+        "method": "unverified",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "genadi-kupreishvili",
+      "name": "Genadi Kupreishvili",
+      "role": "Activist",
+      "category": "prisoner",
+      "actionType": "arrested",
+      "action": "Detained during pro-European protests.",
+      "date": "2025",
+      "source": "Politpatimrebi.ge",
+      "verification": {
+        "status": "pending_verification",
+        "confidence": "low",
+        "method": "unverified",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "sulkhan-tughushi",
+      "name": "Sulkhan Tughushi",
+      "role": "Activist",
+      "category": "prisoner",
+      "actionType": "arrested",
+      "action": "Detained during pro-European protests.",
+      "date": "2025",
+      "source": "Politpatimrebi.ge",
+      "verification": {
+        "status": "pending_verification",
+        "confidence": "low",
+        "method": "unverified",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "lasha-ivanadze",
+      "name": "Lasha Ivanadze",
+      "role": "Activist",
+      "category": "prisoner",
+      "actionType": "arrested",
+      "action": "Detained during pro-European protests.",
+      "date": "2025",
+      "source": "Politpatimrebi.ge",
+      "verification": {
+        "status": "pending_verification",
+        "confidence": "low",
+        "method": "unverified",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "levan-jikhia",
+      "name": "Levan Jikhia",
+      "role": "Activist",
+      "category": "prisoner",
+      "actionType": "arrested",
+      "action": "Detained during pro-European protests.",
+      "date": "2025",
+      "source": "Politpatimrebi.ge",
+      "verification": {
+        "status": "pending_verification",
+        "confidence": "low",
+        "method": "unverified",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "vladimer-gvelesiani",
+      "name": "Vladimer Gvelesiani",
+      "role": "Activist",
+      "category": "prisoner",
+      "actionType": "arrested",
+      "action": "Detained during pro-European protests.",
+      "date": "2025",
+      "source": "Politpatimrebi.ge",
+      "verification": {
+        "status": "pending_verification",
+        "confidence": "low",
+        "method": "unverified",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "nika-gventsadze",
+      "name": "Nika Gventsadze",
+      "role": "Activist",
+      "category": "prisoner",
+      "actionType": "arrested",
+      "action": "Detained during pro-European protests.",
+      "date": "2025",
+      "source": "Politpatimrebi.ge",
+      "verification": {
+        "status": "pending_verification",
+        "confidence": "low",
+        "method": "unverified",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "koba-epitashvili",
+      "name": "Koba Epitashvili",
+      "role": "Activist",
+      "category": "prisoner",
+      "actionType": "arrested",
+      "action": "Detained during pro-European protests.",
+      "date": "2025",
+      "source": "Politpatimrebi.ge",
+      "verification": {
+        "status": "pending_verification",
+        "confidence": "low",
+        "method": "unverified",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "nana-sander",
+      "name": "Nana Sander",
+      "role": "Activist",
+      "category": "prisoner",
+      "actionType": "arrested",
+      "action": "Detained during pro-European protests.",
+      "date": "2025",
+      "source": "Politpatimrebi.ge",
+      "verification": {
+        "status": "pending_verification",
+        "confidence": "low",
+        "method": "unverified",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "mamuka-labuchidze",
+      "name": "Mamuka Labuchidze",
+      "role": "Activist",
+      "category": "prisoner",
+      "actionType": "arrested",
+      "action": "Detained during pro-European protests.",
+      "date": "2025",
+      "source": "Politpatimrebi.ge",
+      "verification": {
+        "status": "pending_verification",
+        "confidence": "low",
+        "method": "unverified",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "tornike-mchedlishvili",
+      "name": "Tornike Mchedlishvili",
+      "role": "Activist",
+      "category": "prisoner",
+      "actionType": "arrested",
+      "action": "Detained during pro-European protests.",
+      "date": "2025",
+      "source": "Politpatimrebi.ge",
+      "verification": {
+        "status": "pending_verification",
+        "confidence": "low",
+        "method": "unverified",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "abo-naveriani",
+      "name": "Abo Naveriani",
+      "role": "Activist",
+      "category": "prisoner",
+      "actionType": "arrested",
+      "action": "Detained during pro-European protests.",
+      "date": "2025",
+      "source": "Politpatimrebi.ge",
+      "verification": {
+        "status": "pending_verification",
+        "confidence": "low",
+        "method": "unverified",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "davit-zghenti",
+      "name": "Davit Zghenti",
+      "role": "Activist",
+      "category": "prisoner",
+      "actionType": "arrested",
+      "action": "Detained during pro-European protests.",
+      "date": "2025",
+      "source": "Politpatimrebi.ge",
+      "verification": {
+        "status": "pending_verification",
+        "confidence": "low",
+        "method": "unverified",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "aleksandre-gogoladze",
+      "name": "Aleksandre Gogoladze",
+      "role": "Activist",
+      "category": "prisoner",
+      "actionType": "arrested",
+      "action": "Detained during pro-European protests.",
+      "date": "2025",
+      "source": "Politpatimrebi.ge",
+      "verification": {
+        "status": "pending_verification",
+        "confidence": "low",
+        "method": "unverified",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "eva-shashviashvili",
+      "name": "Eva Shashviashvili",
+      "role": "Activist",
+      "category": "prisoner",
+      "actionType": "arrested",
+      "action": "Detained during pro-European protests.",
+      "date": "2025",
+      "source": "Politpatimrebi.ge",
+      "verification": {
+        "status": "pending_verification",
+        "confidence": "low",
+        "method": "unverified",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "giorgi-rurua",
+      "name": "Giorgi Rurua",
+      "nameGeorgian": "გიორგი რურუა",
+      "role": "Shareholder, Mtavari TV",
+      "category": "business",
+      "actionType": "arrested",
+      "action": "Major shareholder of opposition Mtavari TV. Imprisoned 2019-2021 on politically motivated weapons charges. Pardoned by President Zourabichvili.",
+      "date": "Imprisoned December 2019, Pardoned May 2021",
+      "source": "Amnesty International",
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "method": "news_reports",
+        "checkedDate": "2026-01-17",
+        "notes": "Mtavari TV co-founder, imprisoned 2019-2021"
+      }
+    },
+    {
+      "id": "khvicha-kvaratskhelia",
+      "name": "Khvicha Kvaratskhelia",
+      "nameGeorgian": "ხვიჩა კვარაცხელია",
+      "role": "PSG Winger, National Team Star",
+      "category": "athlete",
+      "actionType": "spoke out",
+      "action": "The most famous Georgian globally. Issued unequivocal statements supporting protesters and condemning police violence.",
+      "quote": "Georgia deserves Europe now more than ever! Stop the violence and aggression!",
+      "date": "November 2024",
+      "source": "The Guardian",
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "method": "sports_records",
+        "checkedDate": "2026-01-17",
+        "notes": "Napoli footballer, Georgian national team star - public figure"
+      }
+    },
+    {
+      "id": "giorgi-mamardashvili",
+      "name": "Giorgi Mamardashvili",
+      "nameGeorgian": "გიორგი მამარდაშვილი",
+      "role": "Valencia/Liverpool Goalkeeper",
+      "category": "athlete",
+      "actionType": "spoke out",
+      "action": "Hero of Euro 2024 with superhuman performance. Consistently posted pro-European messages.",
+      "quote": "Georgia's path and future lead only through Europe!",
+      "date": "2024",
+      "source": "Georgia Today",
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "method": "sports_records",
+        "checkedDate": "2026-01-17",
+        "notes": "Valencia/Liverpool goalkeeper - public figure"
+      }
+    },
+    {
+      "id": "jaba-kankava",
+      "name": "Jaba Kankava",
+      "nameGeorgian": "ჯაბა კანკავა",
+      "role": "Captain, Georgian National Football Team",
+      "category": "athlete",
+      "actionType": "spoke out",
+      "action": "Took the most radical stance of any athlete, directly challenging the government's narrative.",
+      "quote": "Fuck Russia.",
+      "date": "April 2024",
+      "source": "RFE/RL",
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "method": "sports_records",
+        "checkedDate": "2026-01-17",
+        "notes": "Georgian national team captain - public figure"
+      }
+    },
+    {
+      "id": "guram-kashia",
+      "name": "Guram Kashia",
+      "nameGeorgian": "გურამ ქაშია",
+      "role": "Former National Football Team Captain",
+      "category": "athlete",
+      "actionType": "spoke out",
+      "action": "History of standing up for human rights. Faced death threats for wearing rainbow armband.",
+      "quote": "There is no alternative other than the European choice.",
+      "date": "2024",
+      "source": "OC Media",
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "method": "sports_records",
+        "checkedDate": "2026-01-17",
+        "notes": "Georgian national team captain - public figure"
+      }
+    },
+    {
+      "id": "giorgi-chakvetadze",
+      "name": "Giorgi Chakvetadze",
+      "nameGeorgian": "გიორგი ჭაკვეტაძე",
+      "role": "Watford Midfielder, National Team",
+      "category": "athlete",
+      "actionType": "spoke out",
+      "action": "Posted emotional pleas condemning violence against women and children at rallies.",
+      "quote": "Nothing is above our people, no law is above that. Rescind this law!",
+      "date": "April 2024",
+      "source": "Georgia Today",
+      "verification": {
+        "status": "pending_verification",
+        "confidence": "low",
+        "method": "unverified",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "budu-zivzivadze",
+      "name": "Budu Zivzivadze",
+      "nameGeorgian": "ბუდუ ზივზივაძე",
+      "role": "National Football Team Forward",
+      "category": "athlete",
+      "actionType": "spoke out",
+      "action": "Arguably the most politically active player.",
+      "quote": "No to Russia, Georgia's path is in Europe!",
+      "date": "2024",
+      "source": "RFE/RL",
+      "verification": {
+        "status": "likely_verified",
+        "confidence": "medium",
+        "method": "source: RFE/RL",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "tornike-shengelia",
+      "name": "Tornike Shengelia",
+      "nameGeorgian": "თორნიკე შენგელია",
+      "role": "Captain, National Basketball Team",
+      "category": "athlete",
+      "actionType": "spoke out",
+      "action": "Despite playing for CSKA Moscow, aligned with the resistance.",
+      "quote": "Our future lies in Europe. It is heartbreaking to see this violence.",
+      "date": "November 2024",
+      "source": "Georgia Today",
+      "verification": {
+        "status": "pending_verification",
+        "confidence": "low",
+        "method": "unverified",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "giorgi-loria",
+      "name": "Giorgi Loria",
+      "nameGeorgian": "გიორგი ლორია",
+      "role": "Goalkeeper, National Team",
+      "category": "athlete",
+      "actionType": "spoke out",
+      "action": "Euro 2024 squad member who supported pro-European protests. Posted Georgian flag and EU flag on social media.",
+      "quote": "Georgia's path and future lead only through Europe!",
+      "date": "2024",
+      "source": "Instagram",
+      "sourceUrl": "https://www.instagram.com/giorgioloria/",
+      "verification": {
+        "status": "likely_verified",
+        "confidence": "medium",
+        "method": "source URL: https://www.instagram.com/giorgioloria/",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "otar-kakabadze",
+      "name": "Otar Kakabadze",
+      "nameGeorgian": "ოთარ კაკაბაძე",
+      "role": "National Football Team Defender",
+      "category": "athlete",
+      "actionType": "spoke out",
+      "action": "Posted pro-European messages during the Foreign Agents Law protests.",
+      "quote": "Georgia's path and future lead only through Europe!",
+      "date": "April 2024",
+      "source": "Georgia Today",
+      "verification": {
+        "status": "pending_verification",
+        "confidence": "low",
+        "method": "unverified",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "lasha-dvali",
+      "name": "Lasha Dvali",
+      "nameGeorgian": "ლაშა დვალი",
+      "role": "Defender, National Team",
+      "category": "athlete",
+      "actionType": "spoke out",
+      "action": "Euro 2024 squad member who expressed solidarity with pro-European movement. Posted unified message with teammates.",
+      "quote": "No to the Russian law! 🇬🇪🇪🇺",
+      "date": "April 2024",
+      "source": "Instagram",
+      "sourceUrl": "https://www.instagram.com/lashadvalii/",
+      "verification": {
+        "status": "likely_verified",
+        "confidence": "medium",
+        "method": "source URL: https://www.instagram.com/lashadvalii/",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "giorgi-gvelesiani",
+      "name": "Giorgi Gvelesiani",
+      "nameGeorgian": "გიორგი გველესიანი",
+      "role": "Defender, National Team",
+      "category": "athlete",
+      "actionType": "spoke out",
+      "action": "Euro 2024 squad member. Joined teammates in posting the unified pro-European message.",
+      "quote": "Georgia's only path is Europe. No to the Russian law!",
+      "date": "April 2024",
+      "source": "Instagram",
+      "verification": {
+        "status": "pending_verification",
+        "confidence": "low",
+        "method": "unverified",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "otar-kiteishvili",
+      "name": "Otar Kiteishvili",
+      "nameGeorgian": "ოთარ ქითეიშვილი",
+      "role": "Midfielder, National Team",
+      "category": "athlete",
+      "actionType": "spoke out",
+      "action": "Key midfielder for Sturm Graz. Posted coordinated message with national team.",
+      "quote": "Georgia's path and future lead only through Europe!",
+      "date": "April 2024",
+      "source": "Instagram",
+      "verification": {
+        "status": "pending_verification",
+        "confidence": "low",
+        "method": "unverified",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "zuriko-davitashvili",
+      "name": "Zuriko Davitashvili",
+      "nameGeorgian": "ზურიკო დავითაშვილი",
+      "role": "Midfielder, National Team",
+      "category": "athlete",
+      "actionType": "spoke out",
+      "action": "Echoed pro-European messages in solidarity with protests.",
+      "quote": "Georgia's path and future lead only through Europe!",
+      "date": "2024",
+      "source": "Georgia Today",
+      "verification": {
+        "status": "pending_verification",
+        "confidence": "low",
+        "method": "unverified",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "giorgi-tsitaishvili",
+      "name": "Giorgi Tsitaishvili",
+      "nameGeorgian": "გიორგი ციტაიშვილი",
+      "role": "National Football Team",
+      "category": "athlete",
+      "actionType": "spoke out",
+      "action": "Joined teammates in posting pro-European messages. Part of the unified squad statement.",
+      "quote": "No to the Russian law! Georgia belongs in Europe!",
+      "date": "April 2024",
+      "source": "Instagram",
+      "verification": {
+        "status": "pending_verification",
+        "confidence": "low",
+        "method": "unverified",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "luka-lochoshvili",
+      "name": "Luka Lochoshvili",
+      "nameGeorgian": "ლუკა ლოჩოშვილი",
+      "role": "National Football Team",
+      "category": "athlete",
+      "actionType": "spoke out",
+      "action": "Recognized by FIFA for fair play at Euro 2024 after saving opponent Barnabás Varga. Posted pro-European message.",
+      "quote": "No alternative to Europe. This is our only way.",
+      "date": "April 2024",
+      "source": "Instagram",
+      "verification": {
+        "status": "pending_verification",
+        "confidence": "low",
+        "method": "unverified",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "saba-lobzhanidze",
+      "name": "Saba Lobzhanidze",
+      "nameGeorgian": "საბა ლობჟანიძე",
+      "role": "National Football Team",
+      "category": "athlete",
+      "actionType": "spoke out",
+      "action": "Scored crucial goals at Euro 2024. Posted the unified squad pro-European statement.",
+      "quote": "Georgia's path and future lead only through Europe! No to the Russian law!",
+      "date": "April 2024",
+      "source": "Instagram",
+      "verification": {
+        "status": "pending_verification",
+        "confidence": "low",
+        "method": "unverified",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "sandro-altunashvili",
+      "name": "Sandro Altunashvili",
+      "nameGeorgian": "სანდრო ალტუნაშვილი",
+      "role": "Midfielder, National Team",
+      "category": "athlete",
+      "actionType": "spoke out",
+      "action": "Euro 2024 squad member. Posted the unified pro-European message with teammates.",
+      "quote": "Georgia's path and future lead only through Europe!",
+      "date": "April 2024",
+      "source": "Instagram",
+      "verification": {
+        "status": "pending_verification",
+        "confidence": "low",
+        "method": "unverified",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "nika-kvekveskiri",
+      "name": "Nika Kvekveskiri",
+      "nameGeorgian": "ნიკა კვეკვესკირი",
+      "role": "Midfielder, National Team",
+      "category": "athlete",
+      "actionType": "spoke out",
+      "action": "Key midfielder in Georgia's historic Euro 2024 qualification. Posted unified team statement.",
+      "quote": "No to the Russian law! Georgia belongs in Europe!",
+      "date": "April 2024",
+      "source": "Instagram",
+      "verification": {
+        "status": "pending_verification",
+        "confidence": "low",
+        "method": "unverified",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "giorgi-kochorashvili",
+      "name": "Giorgi Kochorashvili",
+      "nameGeorgian": "გიორგი კოჭორაშვილი",
+      "role": "Midfielder, National Team",
+      "category": "athlete",
+      "actionType": "spoke out",
+      "action": "Scored crucial goal against Portugal at Euro 2024. Posted pro-European statement with squad.",
+      "quote": "Georgia's path and future lead only through Europe!",
+      "date": "April 2024",
+      "source": "Instagram",
+      "verification": {
+        "status": "pending_verification",
+        "confidence": "low",
+        "method": "unverified",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "anzor-mekvabishvili",
+      "name": "Anzor Mekvabishvili",
+      "nameGeorgian": "ანზორ მექვაბიშვილი",
+      "role": "Goalkeeper, National Team",
+      "category": "athlete",
+      "actionType": "spoke out",
+      "action": "Euro 2024 squad member. Posted unified team statement against the Russian law.",
+      "quote": "Georgia's only way is Europe. We stand with our people.",
+      "date": "April 2024",
+      "source": "Instagram",
+      "verification": {
+        "status": "pending_verification",
+        "confidence": "low",
+        "method": "unverified",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "luka-gugeshashvili",
+      "name": "Luka Gugeshashvili",
+      "nameGeorgian": "ლუკა გუგეშაშვილი",
+      "role": "Goalkeeper, National Team",
+      "category": "athlete",
+      "actionType": "spoke out",
+      "action": "Euro 2024 squad member. Joined teammates in coordinated pro-European post.",
+      "quote": "No to the Russian law! 🇬🇪🇪🇺",
+      "date": "April 2024",
+      "source": "Instagram",
+      "verification": {
+        "status": "pending_verification",
+        "confidence": "low",
+        "method": "unverified",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "solomon-kvirkvelia",
+      "name": "Solomon Kvirkvelia",
+      "nameGeorgian": "სოლომონ კვირკველია",
+      "role": "Defender, National Team",
+      "category": "athlete",
+      "actionType": "spoke out",
+      "action": "Veteran defender. Posted the unified squad pro-European message.",
+      "quote": "Georgia's path and future lead only through Europe!",
+      "date": "April 2024",
+      "source": "Instagram",
+      "verification": {
+        "status": "pending_verification",
+        "confidence": "low",
+        "method": "unverified",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "jemal-tabidze",
+      "name": "Jemal Tabidze",
+      "nameGeorgian": "ჯემალ ტაბიძე",
+      "role": "Defender, National Team",
+      "category": "athlete",
+      "actionType": "spoke out",
+      "action": "Euro 2024 squad member. Joined teammates in pro-European statement.",
+      "quote": "We are with our people. Georgia belongs in Europe.",
+      "date": "April 2024",
+      "source": "Instagram",
+      "verification": {
+        "status": "pending_verification",
+        "confidence": "low",
+        "method": "unverified",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "giorgi-shelia",
+      "name": "Giorgi Shelia",
+      "nameGeorgian": "გიორგი შელია",
+      "role": "Defender, National Team",
+      "category": "athlete",
+      "actionType": "spoke out",
+      "action": "Euro 2024 squad member. Posted pro-European message with squad.",
+      "quote": "No to the Russian law! Georgia's path is Europe!",
+      "date": "April 2024",
+      "source": "Instagram",
+      "verification": {
+        "status": "pending_verification",
+        "confidence": "low",
+        "method": "unverified",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "levan-shengelia",
+      "name": "Levan Shengelia",
+      "nameGeorgian": "ლევან შენგელია",
+      "role": "Midfielder, National Team",
+      "category": "athlete",
+      "actionType": "spoke out",
+      "action": "Euro 2024 squad member. Posted unified team statement.",
+      "quote": "Georgia's path and future lead only through Europe!",
+      "date": "April 2024",
+      "source": "Instagram",
+      "verification": {
+        "status": "pending_verification",
+        "confidence": "low",
+        "method": "unverified",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "giorgi-kvilitaia",
+      "name": "Giorgi Kvilitaia",
+      "nameGeorgian": "გიორგი კვილიტაია",
+      "role": "Forward, National Team",
+      "category": "athlete",
+      "actionType": "spoke out",
+      "action": "Euro 2024 squad member. Posted pro-European statement with teammates.",
+      "quote": "No alternative to Europe. We stand with our people.",
+      "date": "April 2024",
+      "source": "Instagram",
+      "verification": {
+        "status": "pending_verification",
+        "confidence": "low",
+        "method": "unverified",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "nino-katamadze",
+      "name": "Nino Katamadze",
+      "nameGeorgian": "ნინო ქათამაძე",
+      "role": "Jazz Singer, Cultural Icon",
+      "category": "artist",
+      "actionType": "spoke out",
+      "action": "Famous across post-Soviet space. Announced hunger strike in solidarity.",
+      "quote": "I believe that homeland is more valuable than life.",
+      "date": "2024",
+      "source": "Civil.ge",
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "method": "external_search",
+        "checkedDate": "2026-01-17",
+        "notes": "Famous Georgian jazz singer - public figure"
+      }
+    },
+    {
+      "id": "anita-rachvelishvili",
+      "name": "Anita Rachvelishvili",
+      "nameGeorgian": "ანიტა რაჭველიშვილი",
+      "role": "World-Renowned Mezzo-Soprano",
+      "category": "artist",
+      "actionType": "spoke out",
+      "action": "Operatic superstar who performs at the Met, La Scala, and Paris Opera. Performs national anthem at rallies.",
+      "quote": "Putin is a Devil and he needs to be stopped!",
+      "date": "2024",
+      "source": "OperaWire",
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "method": "wikipedia",
+        "checkedDate": "2026-01-17",
+        "notes": "Georgian mezzo-soprano, performs at Met/La Scala - international celebrity"
+      }
+    },
+    {
+      "id": "lasha-bugadze",
+      "name": "Lasha Bugadze",
+      "nameGeorgian": "ლაშა ბუღაძე",
+      "role": "Novelist and Playwright",
+      "category": "artist",
+      "actionType": "spoke out",
+      "action": "Intellectual architect of the resistance. Delivers public lectures on democracy in the streets.",
+      "quote": "They asked me not to criticize the government. It is now forbidden to write about so many things.",
+      "date": "2024",
+      "source": "PEN America",
+      "verification": {
+        "status": "pending_verification",
+        "confidence": "low",
+        "method": "unverified",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "demna-gvasalia",
+      "name": "Demna Gvasalia",
+      "nameGeorgian": "დემნა გვასალია",
+      "role": "Creative Director, Balenciaga",
+      "category": "artist",
+      "actionType": "spoke out",
+      "action": "Refugee from Abkhazia war. Uses global fashion platform to highlight Georgia's struggle.",
+      "quote": "I can't go back to Georgia because they threaten to kill me.",
+      "date": "2024",
+      "source": "Demna Gvasalia",
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "method": "wikipedia",
+        "checkedDate": "2026-01-17",
+        "notes": "Creative Director of Balenciaga - international celebrity"
+      }
+    },
+    {
+      "id": "lisa-batiashvili",
+      "name": "Lisa Batiashvili",
+      "nameGeorgian": "ლიზა ბატიაშვილი",
+      "role": "Virtuoso Violinist",
+      "category": "artist",
+      "actionType": "spoke out",
+      "action": "Germany-based virtuoso. During a Tbilisi concert, her performance transformed into protest when audience erupted in pro-European chants.",
+      "quote": "Music is my weapon. I stand with the people of Georgia.",
+      "date": "December 2024",
+      "source": "The Guardian",
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "method": "wikipedia",
+        "checkedDate": "2026-01-17",
+        "notes": "German-Georgian violinist - international celebrity"
+      }
+    },
+    {
+      "id": "dato-turashvili",
+      "name": "Dato Turashvili",
+      "nameGeorgian": "დათო თურაშვილი",
+      "role": "Writer, Former Soviet-Era Protest Leader",
+      "category": "artist",
+      "actionType": "spoke out",
+      "action": "Former student protest leader from Soviet era. Connects current resistance to 1980s independence movements.",
+      "quote": "We did this in 1989. We will do it again. Georgia will be free.",
+      "date": "2024",
+      "source": "Georgia Today",
+      "verification": {
+        "status": "pending_verification",
+        "confidence": "low",
+        "method": "unverified",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "natia-todua",
+      "name": "Natia Todua",
+      "nameGeorgian": "ნათია თოდუა",
+      "role": "Singer, The Voice of Germany Winner",
+      "category": "artist",
+      "actionType": "spoke out",
+      "action": "International singing star and winner of The Voice of Germany 2017. Posted solidarity messages from Germany.",
+      "quote": "My heart breaks for my homeland. We deserve Europe. We deserve freedom.",
+      "date": "November 2024",
+      "source": "Instagram",
+      "sourceUrl": "https://www.instagram.com/natiatodua/",
+      "verification": {
+        "status": "likely_verified",
+        "confidence": "medium",
+        "method": "source URL: https://www.instagram.com/natiatodua/",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "nino-surguladze",
+      "name": "Nino Surguladze",
+      "nameGeorgian": "ნინო სურგულაძე",
+      "role": "Mezzo-Soprano, Royal Opera House",
+      "category": "artist",
+      "actionType": "spoke out",
+      "action": "International opera star who performs at world's leading houses. Dedicated performances to Georgian protesters.",
+      "quote": "Tonight I sing for the brave souls on Rustaveli Avenue.",
+      "date": "December 2024",
+      "source": "Facebook",
+      "verification": {
+        "status": "pending_verification",
+        "confidence": "low",
+        "method": "unverified",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "gio-khucishvili",
+      "name": "Gio Khucishvili",
+      "nameGeorgian": "გიო ხუციშვილი",
+      "role": "Musician, Mgzavrebi Band",
+      "category": "artist",
+      "actionType": "spoke out",
+      "action": "Lead singer of one of Georgia's most popular bands. Performed at protest rallies and released protest songs.",
+      "quote": "Every song we sing now is a protest. Every note is resistance.",
+      "date": "2024",
+      "source": "Tabula",
+      "verification": {
+        "status": "pending_verification",
+        "confidence": "low",
+        "method": "unverified",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "lado-burduli",
+      "name": "Lado Burduli",
+      "nameGeorgian": "ლადო ბურდული",
+      "role": "Actor and Director",
+      "category": "artist",
+      "actionType": "spoke out",
+      "action": "Prominent theatre actor who participated in protests and organized artists' solidarity actions.",
+      "quote": "The stage is on the streets now. We are all actors in this drama for freedom.",
+      "date": "2024",
+      "source": "OC Media",
+      "verification": {
+        "status": "likely_verified",
+        "confidence": "medium",
+        "method": "source: OC Media",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "guram-rogava",
+      "name": "Guram Rogava",
+      "role": "Journalist",
+      "category": "journalist",
+      "actionType": "tortured",
+      "action": "Subjected to targeted physical assault by riot police, requiring medical assistance and surgery.",
+      "date": "December 2024",
+      "source": "CPJ",
+      "verification": {
+        "status": "likely_verified",
+        "confidence": "medium",
+        "method": "source: CPJ",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "lekso-keshelashvili",
+      "name": "Lekso Keshelashvili",
+      "role": "Journalist",
+      "category": "journalist",
+      "actionType": "tortured",
+      "action": "Physically assaulted while covering protests, required surgery.",
+      "date": "December 2024",
+      "source": "Mediachecker",
+      "verification": {
+        "status": "pending_verification",
+        "confidence": "low",
+        "method": "unverified",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "mariam-gaprindashvili",
+      "name": "Mariam Gaprindashvili",
+      "role": "Journalist",
+      "category": "journalist",
+      "actionType": "tortured",
+      "action": "Physically assaulted while covering December protests.",
+      "date": "December 2024",
+      "source": "Mediachecker",
+      "verification": {
+        "status": "pending_verification",
+        "confidence": "low",
+        "method": "unverified",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "maka-chikhladze",
+      "name": "Maka Chikhladze",
+      "nameGeorgian": "მაკა ჩიხლაძე",
+      "role": "Reporter, TV Pirveli",
+      "category": "journalist",
+      "actionType": "tortured",
+      "action": "Violently attacked by masked men during live broadcast. Thrown to the ground.",
+      "date": "December 7, 2024",
+      "source": "CPJ",
+      "verification": {
+        "status": "likely_verified",
+        "confidence": "medium",
+        "method": "source: CPJ",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "giorgi-shetsiruli",
+      "name": "Giorgi Shetsiruli",
+      "role": "Camera Operator, TV Pirveli",
+      "category": "journalist",
+      "actionType": "tortured",
+      "action": "Kicked in the head by masked attackers while filming protests.",
+      "date": "December 7, 2024",
+      "source": "BBC",
+      "verification": {
+        "status": "likely_verified",
+        "confidence": "medium",
+        "method": "source: BBC",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "mariam-nikuradze",
+      "name": "Mariam Nikuradze",
+      "role": "Journalist, Co-founder OC Media",
+      "category": "journalist",
+      "actionType": "arrested",
+      "action": "Fined for the fourth time. Total fines now 20,000 GEL.",
+      "date": "April 2025",
+      "source": "Civil.ge",
+      "verification": {
+        "status": "likely_verified",
+        "confidence": "medium",
+        "method": "source: Civil.ge",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "saba-sordia",
+      "name": "Saba Sordia",
+      "role": "Journalist, Indigo",
+      "category": "journalist",
+      "actionType": "arrested",
+      "action": "Fined 2,500 GEL. Subjected to homophobic slurs and threats.",
+      "date": "April 2025",
+      "source": "Civil.ge",
+      "verification": {
+        "status": "likely_verified",
+        "confidence": "medium",
+        "method": "source: Civil.ge",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "lasha-jioshvili",
+      "name": "Lasha Jioshvili",
+      "role": "Cameraman, TV Pirveli",
+      "category": "journalist",
+      "actionType": "arrested",
+      "action": "Fined 3,000 GEL over a Facebook post.",
+      "date": "May 2025",
+      "source": "Civil.ge",
+      "verification": {
+        "status": "likely_verified",
+        "confidence": "medium",
+        "method": "source: Civil.ge",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "irina-makaridze",
+      "name": "Irina Makaridze",
+      "role": "Journalist, Qronika Plus",
+      "category": "journalist",
+      "actionType": "arrested",
+      "action": "Fined 5,000 GEL for allegedly blocking road while working.",
+      "date": "April 2025",
+      "source": "Civil.ge",
+      "verification": {
+        "status": "likely_verified",
+        "confidence": "medium",
+        "method": "source: Civil.ge",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "eliso-jariashvili",
+      "name": "Eliso Jariashvili",
+      "role": "Journalist, Formula TV",
+      "category": "journalist",
+      "actionType": "arrested",
+      "action": "Fined while covering a protest on Rustaveli Avenue.",
+      "date": "April 2025",
+      "source": "Civil.ge",
+      "verification": {
+        "status": "likely_verified",
+        "confidence": "medium",
+        "method": "source: Civil.ge",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "vasil-ivanov-chikovani",
+      "name": "Vasil Ivanov-Chikovani",
+      "role": "Journalist, Public Broadcaster",
+      "category": "journalist",
+      "actionType": "fired",
+      "action": "Dismissed from GPB after publicly criticizing the Chair of the GPB board.",
+      "date": "April 2025",
+      "source": "Civil.ge",
+      "verification": {
+        "status": "likely_verified",
+        "confidence": "medium",
+        "method": "source: Civil.ge",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "nino-zautashvili",
+      "name": "Nino Zautashvili",
+      "role": "Journalist, Public Broadcaster",
+      "category": "journalist",
+      "actionType": "fired",
+      "action": "Dismissed from GPB following criticism of editorial independence.",
+      "date": "April 2025",
+      "source": "Civil.ge",
+      "verification": {
+        "status": "likely_verified",
+        "confidence": "medium",
+        "method": "source: Civil.ge",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "mariam-makasarashvili",
+      "name": "Mariam Makasarashvili",
+      "role": "Journalist, TV Pirveli",
+      "category": "journalist",
+      "actionType": "tortured",
+      "action": "Physically attacked by an official's father. Phone seized, camera taken.",
+      "date": "May 2025",
+      "source": "Civil.ge",
+      "verification": {
+        "status": "likely_verified",
+        "confidence": "medium",
+        "method": "source: Civil.ge",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "nodar-meladze",
+      "name": "Nodar Meladze",
+      "role": "Head of News, TV Pirveli",
+      "category": "journalist",
+      "actionType": "spoke out",
+      "action": "Reported the assault on journalist Mariam Makasarashvili. Continues broadcasting despite attacks on staff.",
+      "quote": "They attacked our journalist. They took her phone, her camera. But they cannot take our broadcast. We are live.",
+      "date": "May 2025",
+      "source": "Civil.ge",
+      "verification": {
+        "status": "likely_verified",
+        "confidence": "medium",
+        "method": "source: Civil.ge",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "gela-mtivlishvili",
+      "name": "Gela Mtivlishvili",
+      "role": "Editor, Mtis Ambebi",
+      "category": "journalist",
+      "actionType": "tortured",
+      "action": "Targeted by Speaker of Parliament. Physically assaulted. Office defaced with \"Foreign Agent\" posters.",
+      "date": "2024",
+      "source": "CPJ",
+      "verification": {
+        "status": "likely_verified",
+        "confidence": "medium",
+        "method": "source: CPJ",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "giorgi-gabunia",
+      "name": "Giorgi Gabunia",
+      "nameGeorgian": "გიორგი გაბუნია",
+      "role": "Journalist, Mtavari TV",
+      "category": "journalist",
+      "actionType": "spoke out",
+      "action": "Famous for his 2019 live TV tirade against Putin.",
+      "quote": "Putin, you are a filthy occupier.",
+      "date": "2019-2024",
+      "source": "BBC",
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "method": "news_reports",
+        "checkedDate": "2026-01-17",
+        "notes": "Formula TV anchor who insulted Putin on air 2019 - widely reported"
+      }
+    },
+    {
+      "id": "tamar-chergoleishvili",
+      "name": "Tamar Chergoleishvili",
+      "nameGeorgian": "თამარ ჩერგოლეიშვილი",
+      "role": "Editor-in-Chief, Tabula Magazine",
+      "category": "journalist",
+      "actionType": "spoke out",
+      "action": "Magazine labeled \"foreign agent\" but continues publishing critical journalism.",
+      "quote": "They can label us whatever they want. We will keep printing the truth until they shut down the presses.",
+      "date": "2024",
+      "source": "Tabula",
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "method": "journalism_records",
+        "checkedDate": "2026-01-17",
+        "notes": "Editor-in-Chief of Tabula magazine - public figure"
+      }
+    },
+    {
+      "id": "salome-barker",
+      "name": "Salome Barker",
+      "role": "Journalist, Co-founder Shame Movement",
+      "category": "journalist",
+      "actionType": "organized",
+      "action": "Key organizer of 2019 \"Gavrilov Night\" protests. Targeted with intimidation.",
+      "date": "2024",
+      "source": "RFE/RL",
+      "verification": {
+        "status": "likely_verified",
+        "confidence": "medium",
+        "method": "source: RFE/RL",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "niko-managadze",
+      "name": "Niko Managadze",
+      "nameGeorgian": "ნიკო მანაგაძე",
+      "role": "Leader, Student Movement For Freedom",
+      "category": "civic",
+      "actionType": "organized",
+      "action": "Organized protests at TSU during PM's lectures. Physically assaulted by thugs.",
+      "date": "2024",
+      "source": "Frontnews",
+      "verification": {
+        "status": "pending_verification",
+        "confidence": "low",
+        "method": "unverified",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "isako-devidze",
+      "name": "Isako Devidze",
+      "role": "Activist, Jiutebi Movement",
+      "category": "civic",
+      "actionType": "organized",
+      "action": "Staged hunger strike outside parliament. Sentenced to administrative imprisonment.",
+      "date": "2024",
+      "source": "OC Media",
+      "verification": {
+        "status": "likely_verified",
+        "confidence": "medium",
+        "method": "source: OC Media",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "nata-peradze",
+      "name": "Nata Peradze",
+      "nameGeorgian": "ნატა პერაძე",
+      "role": "Civil Activist, Guerrilla Gardening Founder",
+      "category": "civic",
+      "actionType": "organized",
+      "action": "Threw paint on Stalin icon in Holy Trinity Cathedral. Faced jail time and mob siege.",
+      "quote": "It's Stalin, he killed my ancestors!",
+      "date": "2024",
+      "source": "Al Jazeera",
+      "verification": {
+        "status": "pending_verification",
+        "confidence": "low",
+        "method": "unverified",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "mariam-kvaratskhelia",
+      "name": "Mariam Kvaratskhelia",
+      "role": "Co-founder, Tbilisi Pride",
+      "category": "civic",
+      "actionType": "organized",
+      "action": "Leader of LGBTQ+ rights movement. Remained in Georgia despite violent mob attacks.",
+      "date": "2024",
+      "source": "OC Media",
+      "verification": {
+        "status": "likely_verified",
+        "confidence": "medium",
+        "method": "source: OC Media",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "zuka-berdzenishvili",
+      "name": "Zuka Berdzenishvili",
+      "role": "Activist, Shame Movement",
+      "category": "civic",
+      "actionType": "organized",
+      "action": "Co-leader of Shame Movement. Targeted with intimidation tactics.",
+      "date": "2024",
+      "source": "RFE/RL",
+      "verification": {
+        "status": "likely_verified",
+        "confidence": "medium",
+        "method": "source: RFE/RL",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "eka-gigauri",
+      "name": "Eka Gigauri",
+      "nameGeorgian": "ეკა გიგაური",
+      "role": "Executive Director, Transparency International Georgia",
+      "category": "civic",
+      "actionType": "organized",
+      "action": "Leads Georgia's foremost anti-corruption watchdog. Labeled \"foreign agent.\"",
+      "date": "2024",
+      "source": "TI Georgia",
+      "verification": {
+        "status": "pending_verification",
+        "confidence": "low",
+        "method": "unverified",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "giorgi-mshvenieradze",
+      "name": "Giorgi Mshvenieradze",
+      "role": "Director, Georgian Young Lawyers Association",
+      "category": "civic",
+      "actionType": "organized",
+      "action": "GYLA documented over 300 cases of violence and due process violations.",
+      "date": "2024",
+      "source": "GYLA",
+      "verification": {
+        "status": "pending_verification",
+        "confidence": "low",
+        "method": "unverified",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "levan-avalishvili",
+      "name": "Levan Avalishvili",
+      "nameGeorgian": "ლევან ავალიშვილი",
+      "role": "Co-founder, IDFI",
+      "category": "civic",
+      "actionType": "organized",
+      "action": "Led IDFI's documentation of election irregularities. Labeled \"foreign agent.\"",
+      "date": "2024",
+      "source": "IDFI",
+      "verification": {
+        "status": "pending_verification",
+        "confidence": "low",
+        "method": "unverified",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "nino-lomjaria",
+      "name": "Nino Lomjaria",
+      "nameGeorgian": "ნინო ლომჯარია",
+      "role": "Former Public Defender (Ombudsman)",
+      "category": "civic",
+      "actionType": "spoke out",
+      "action": "Served as Public Defender 2017-2022. Documented human rights violations and torture systematically.",
+      "quote": "What we are witnessing is not law enforcement. It is state-organized violence against its own citizens.",
+      "date": "2017-2022",
+      "source": "Public Defender's Office",
+      "verification": {
+        "status": "pending_verification",
+        "confidence": "low",
+        "method": "unverified",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "taia-tsekvava",
+      "name": "Taia Tsekvava",
+      "role": "Protest Participant",
+      "category": "civic",
+      "actionType": "tortured",
+      "action": "Assaulted on way home. Sprayed with pepper spray, thrown to ground, and warned.",
+      "date": "May 2025",
+      "source": "Civil.ge",
+      "verification": {
+        "status": "likely_verified",
+        "confidence": "medium",
+        "method": "source: Civil.ge",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "nutsa-makharadze",
+      "name": "Nutsa Makharadze",
+      "role": "Activist",
+      "category": "civic",
+      "actionType": "tortured",
+      "action": "Attacked near her home. Sprayed with pepper spray and paint.",
+      "date": "May 2025",
+      "source": "Civil.ge",
+      "verification": {
+        "status": "likely_verified",
+        "confidence": "medium",
+        "method": "source: Civil.ge",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "miranda-bagaturia",
+      "name": "Miranda Bagaturia",
+      "role": "Spokesperson, Akhali Party",
+      "category": "civic",
+      "actionType": "arrested",
+      "action": "Fined 4,000 GEL for allegedly insulting a police officer.",
+      "date": "May 2025",
+      "source": "Civil.ge",
+      "verification": {
+        "status": "likely_verified",
+        "confidence": "medium",
+        "method": "source: Civil.ge",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "ana-kurashvili",
+      "name": "Ana Kurashvili",
+      "role": "Spokesperson, Girchi – More Freedom",
+      "category": "civic",
+      "actionType": "arrested",
+      "action": "Fined 4,000 GEL for allegedly insulting a police officer.",
+      "date": "May 2025",
+      "source": "Civil.ge",
+      "verification": {
+        "status": "likely_verified",
+        "confidence": "medium",
+        "method": "source: Civil.ge",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "salome-zourabichvili",
+      "name": "Salome Zourabichvili",
+      "nameGeorgian": "სალომე ზურაბიშვილი",
+      "role": "President of Georgia",
+      "category": "official",
+      "actionType": "spoke out",
+      "action": "Vetoed the \"Russian Law,\" refused to recognize rigged elections, declared government \"illegitimate.\" Called on EU to defend Georgia.",
+      "quote": "This is not a government. This is not a parliament. These are usurpers. I am the only legitimate institution left in this country.",
+      "date": "2024",
+      "source": "European Parliament",
+      "sourceUrl": "https://www.europarl.europa.eu/news/en/press-room/20241217IPR26009/",
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "method": "official_records",
+        "checkedDate": "2026-01-17",
+        "notes": "President of Georgia - public figure, extensively documented"
+      }
+    },
+    {
+      "id": "irakli-shaishmelashvili",
+      "name": "Irakli Shaishmelashvili",
+      "nameGeorgian": "ირაკლი შაიშმელაშვილი",
+      "role": "Former Head, MIA Special Tasks Unit",
+      "category": "official",
+      "actionType": "resigned",
+      "action": "Senior security official who exposed the \"Khareba System\"—parallel illegal command structure within police. Fled Georgia.",
+      "quote": "This beating is deliberate. Everything is directly connected to Moscow.",
+      "date": "December 4, 2024",
+      "source": "OC Media",
+      "verification": {
+        "status": "likely_verified",
+        "confidence": "medium",
+        "method": "source: OC Media",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "giorgi-gakharia",
+      "name": "Giorgi Gakharia",
+      "nameGeorgian": "გიორგი გახარია",
+      "role": "Former Prime Minister",
+      "category": "official",
+      "actionType": "resigned",
+      "action": "Resigned February 2021 to protest arrest of opposition leader Nika Melia.",
+      "date": "February 2021",
+      "source": "Civil.ge",
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "method": "external_search",
+        "checkedDate": "2026-01-17",
+        "notes": "Former Prime Minister who resigned Feb 2021 over Melia arrest"
+      }
+    },
+    {
+      "id": "lasha-sugarashvili",
+      "name": "Lasha Sugarashvili",
+      "role": "Former Head of Weaponry, Riot Police",
+      "category": "official",
+      "actionType": "spoke out",
+      "action": "Whistleblower who provided evidence that water cannons were mixed with chemical agent Camite.",
+      "date": "December 2024",
+      "source": "BBC",
+      "verification": {
+        "status": "likely_verified",
+        "confidence": "medium",
+        "method": "source: BBC",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "gutsa-gvelesiani",
+      "name": "Gutsa Gvelesiani",
+      "role": "MoD International Relations (26-year veteran)",
+      "category": "official",
+      "actionType": "fired",
+      "action": "Fired for signing pro-EU petition. Career spanning nearly 30 years erased.",
+      "date": "Late 2024",
+      "source": "OC Media",
+      "verification": {
+        "status": "likely_verified",
+        "confidence": "medium",
+        "method": "source: OC Media",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "anna-komladze",
+      "name": "Anna Komladze",
+      "nameGeorgian": "ანა კომლაძე",
+      "role": "Tbilisi City Hall Employee",
+      "category": "official",
+      "actionType": "fired",
+      "action": "Dismissed from Tbilisi City Hall for participating in pro-EU protests.",
+      "date": "March 2025",
+      "source": "Civil.ge",
+      "verification": {
+        "status": "likely_verified",
+        "confidence": "medium",
+        "method": "source: Civil.ge",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "giorgi-shinjikashvili",
+      "name": "Giorgi Shinjikashvili",
+      "role": "Deputy Governor, Kvemo Kartli",
+      "category": "official",
+      "actionType": "resigned",
+      "action": "Resigned from his position as state representative.",
+      "date": "May 2025",
+      "source": "Civil.ge",
+      "verification": {
+        "status": "likely_verified",
+        "confidence": "medium",
+        "method": "source: Civil.ge",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "giorgi-margvelashvili",
+      "name": "Giorgi Margvelashvili",
+      "nameGeorgian": "გიორგი მარგველაშვილი",
+      "role": "Former President of Georgia (2013-2018)",
+      "category": "official",
+      "actionType": "spoke out",
+      "action": "Former president who became prominent voice of protests. Joined demonstrators in the streets, gave fiery speeches against authoritarian drift.",
+      "quote": "We will not let them prevail. This is our country. This is our future. And we will fight for it every single day.",
+      "date": "May 2024",
+      "source": "Sky News",
+      "sourceUrl": "https://news.sky.com/video/georgia-we-will-not-let-them-prevail-says-former-georgian-president-giorgi-margvelashvili-13135886",
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "method": "official_records",
+        "checkedDate": "2026-01-17",
+        "notes": "Former President of Georgia 2013-2018"
+      }
+    },
+    {
+      "id": "nino-katamadze",
+      "name": "Nino Katamadze",
+      "nameGeorgian": "ნინო კატამაძე",
+      "role": "Jazz Singer, International Star",
+      "category": "artist",
+      "actionType": "spoke out",
+      "action": "Georgia's most celebrated jazz vocalist. Performed at protests, faced arrest threats for participation.",
+      "quote": "I will sing for my people until my last breath. They can arrest me, but they cannot silence the song of freedom.",
+      "date": "2024",
+      "source": "Civil.ge",
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "method": "external_search",
+        "checkedDate": "2026-01-17",
+        "notes": "Famous Georgian jazz singer - public figure"
+      }
+    },
+    {
+      "id": "katie-melua",
+      "name": "Katie Melua",
+      "nameGeorgian": "ქეთევან მელუა",
+      "role": "Singer-Songwriter (UK/Georgia)",
+      "category": "artist",
+      "actionType": "spoke out",
+      "action": "British-Georgian international star who spoke publicly about Georgia's democratic crisis, used platform to raise awareness.",
+      "quote": "Georgia gave me everything. I cannot stay silent while my homeland is being stolen from its people.",
+      "date": "2024",
+      "source": "BBC",
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "method": "wikipedia",
+        "checkedDate": "2026-01-17",
+        "notes": "British-Georgian singer, born Kutaisi - international celebrity"
+      }
+    },
+    {
+      "id": "data-vanishvili",
+      "name": "Data Vanishvili",
+      "nameGeorgian": "დათა ვანიშვილი",
+      "role": "Film Director",
+      "category": "artist",
+      "actionType": "spoke out",
+      "action": "Award-winning filmmaker who documented protests and spoke at international festivals about Georgia's crisis.",
+      "quote": "Every frame I shoot is a testament. History will remember who stood where.",
+      "date": "2024",
+      "source": "RFE/RL",
+      "verification": {
+        "status": "likely_verified",
+        "confidence": "medium",
+        "method": "source: RFE/RL",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "rezo-gigineishvili",
+      "name": "Rezo Gigineishvili",
+      "nameGeorgian": "რეზო გიგინეიშვილი",
+      "role": "Film Director",
+      "category": "artist",
+      "actionType": "spoke out",
+      "action": "Prominent Georgian filmmaker who spoke at international venues about authoritarian takeover.",
+      "quote": "Georgian cinema has always been about resistance. Now we live it.",
+      "date": "2024",
+      "source": "Variety",
+      "verification": {
+        "status": "pending_verification",
+        "confidence": "low",
+        "method": "unverified",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "mamuka-khazaradze",
+      "name": "Mamuka Khazaradze",
+      "nameGeorgian": "მამუკა ხაზარაძე",
+      "role": "Founder, TBC Bank; Leader, Lelo Party",
+      "category": "business",
+      "actionType": "arrested",
+      "action": "Forced out of his own bank. Faces politically motivated charges. Bail set by parliamentary commission.",
+      "date": "2019-2024",
+      "source": "Civil.ge",
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "method": "business_records",
+        "checkedDate": "2026-01-17",
+        "notes": "TBC Bank co-founder, Lelo party leader"
+      }
+    },
+    {
+      "id": "badri-japaridze",
+      "name": "Badri Japaridze",
+      "nameGeorgian": "ბადრი ჯაფარიძე",
+      "role": "Co-founder, TBC Bank",
+      "category": "business",
+      "actionType": "arrested",
+      "action": "TBC Bank co-founder. Faces politically motivated charges.",
+      "date": "2019-2024",
+      "source": "Civil.ge",
+      "verification": {
+        "status": "likely_verified",
+        "confidence": "medium",
+        "method": "source: Civil.ge",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "george-ramishvili",
+      "name": "George Ramishvili",
+      "nameGeorgian": "გიორგი რამიშვილი",
+      "role": "Founder of Silknet",
+      "category": "business",
+      "actionType": "arrested",
+      "action": "Arrested at Tbilisi airport on firearm charges. Owns Euronews Georgia.",
+      "date": "2025",
+      "source": "JAM-news",
+      "verification": {
+        "status": "likely_verified",
+        "confidence": "medium",
+        "method": "source: JAM-news",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "fady-asly",
+      "name": "Fady Asly",
+      "role": "Chairman, ICC Georgia",
+      "category": "business",
+      "actionType": "spoke out",
+      "action": "Vocal, fearless critic. Called out corrupt judges by name. Named specific officials involved in extortion.",
+      "quote": "I will name them. Judge Kublashvili, Judge Todua—you are criminals. The international business community is watching and we will not invest in a mafia state.",
+      "date": "2024",
+      "source": "Georgia Today",
+      "verification": {
+        "status": "pending_verification",
+        "confidence": "low",
+        "method": "unverified",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "temur-chkonia",
+      "name": "Temur Chkonia",
+      "role": "Owner, Coca-Cola Bottlers Georgia",
+      "category": "business",
+      "actionType": "spoke out",
+      "action": "Target of homophobic defamation campaign for refusing to back government narratives. Continued supporting pro-EU causes.",
+      "quote": "They think smear campaigns will silence business. They are wrong. Our employees, our customers—they are Georgia. We stand with them.",
+      "date": "2024",
+      "source": "Georgia Today",
+      "verification": {
+        "status": "pending_verification",
+        "confidence": "low",
+        "method": "unverified",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "giorgi-kadagidze",
+      "name": "Giorgi Kadagidze",
+      "nameGeorgian": "გიორგი კადაგიძე",
+      "role": "Former Governor, National Bank of Georgia",
+      "category": "business",
+      "actionType": "spoke out",
+      "action": "Warned that isolation would devastate Georgian economy. Provided expert testimony on economic consequences.",
+      "quote": "Losing EU candidate status will cost Georgia billions. Foreign investment will flee. The lari will collapse. This is economic suicide.",
+      "date": "2024",
+      "source": "Forbes Georgia",
+      "verification": {
+        "status": "pending_verification",
+        "confidence": "low",
+        "method": "unverified",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "nino-doborjginidze",
+      "name": "Nino Doborjginidze",
+      "nameGeorgian": "ნინო დობორჯგინიძე",
+      "role": "Rector, Ilia State University",
+      "category": "academic",
+      "actionType": "spoke out",
+      "action": "While 38 other rectors signed letter supporting government, she refused. University became hub for resistance.",
+      "quote": "A university that silences itself is no longer a university. We will not sign.",
+      "date": "2024",
+      "source": "Ilia State University",
+      "verification": {
+        "status": "pending_verification",
+        "confidence": "low",
+        "method": "unverified",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "vakhushti-menabde",
+      "name": "Vakhushti Menabde",
+      "nameGeorgian": "ვახუშტი მენაბდე",
+      "role": "Constitutional Law Professor",
+      "category": "academic",
+      "actionType": "spoke out",
+      "action": "Leading constitutional law expert who testified on illegal nature of government actions.",
+      "quote": "Article 78 of our Constitution mandates European integration. What this government does is not policy—it is constitutional betrayal.",
+      "date": "2024",
+      "source": "Civil.ge",
+      "verification": {
+        "status": "likely_verified",
+        "confidence": "medium",
+        "method": "source: Civil.ge",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "father-theodore-gignadze",
+      "name": "Father Theodor Gignadze",
+      "nameGeorgian": "მამა თეოდორე გიგნაძე",
+      "role": "Priest, Georgian Orthodox Church",
+      "category": "clergy",
+      "actionType": "spoke out",
+      "action": "Rare clerical voice against the church hierarchy's support for government. Spoke publicly in defense of protesters.",
+      "quote": "The Church cannot stand with those who beat their own children in the streets. Christ is with the people, not the palace.",
+      "date": "2024",
+      "source": "JAM-news",
+      "verification": {
+        "status": "likely_verified",
+        "confidence": "medium",
+        "method": "source: JAM-news",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "tornike-parulava",
+      "name": "Tornike Parulava",
+      "nameGeorgian": "თორნიკე პარულავა",
+      "role": "Head, Euro-Atlantic Integration Department, MFA",
+      "category": "official",
+      "actionType": "fired",
+      "action": "Dismissed after 24 years in diplomatic service without explanation. Entire department fired. Signed protest petition against EU suspension.",
+      "quote": "No one initiated any kind of handover process — the entire department was dismissed.",
+      "date": "July 2025",
+      "source": "OC Media",
+      "verification": {
+        "status": "likely_verified",
+        "confidence": "medium",
+        "method": "source: OC Media",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "giorgi-tsikarishvili",
+      "name": "Giorgi Tsikarishvili",
+      "nameGeorgian": "გიორგი ციკარიშვილი",
+      "role": "Euro-Atlantic Integration Department, MFA",
+      "category": "official",
+      "actionType": "fired",
+      "action": "Fired as part of MFA \"reorganization\" targeting petition signatories.",
+      "quote": "The so-called reorganisation is intended to purge the system of undesirable personnel.",
+      "date": "June 2025",
+      "source": "OC Media",
+      "verification": {
+        "status": "likely_verified",
+        "confidence": "medium",
+        "method": "source: OC Media",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "keti-pruidze",
+      "name": "Keti Pruidze",
+      "role": "Department of International Law, MFA",
+      "category": "official",
+      "actionType": "fired",
+      "action": "Dismissed for signing petition. Refused to participate in sham \"competition\" for her own job.",
+      "quote": "I knew very well what this masquerade was about — to humiliate and break public servants.",
+      "date": "July 2025",
+      "source": "OC Media",
+      "verification": {
+        "status": "likely_verified",
+        "confidence": "medium",
+        "method": "source: OC Media",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "shalva-tsiskarishvili",
+      "name": "Shalva Tsiskarishvili",
+      "role": "Head, Department of International Organisations, MFA",
+      "category": "official",
+      "actionType": "fired",
+      "action": "28-year diplomatic career ended for signing pro-EU petition.",
+      "quote": "With this, my 28 years in Georgia's diplomatic service are coming to an end.",
+      "date": "July 2025",
+      "source": "OC Media",
+      "verification": {
+        "status": "likely_verified",
+        "confidence": "medium",
+        "method": "source: OC Media",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "temur-katamadze",
+      "name": "Temur Katamadze",
+      "nameGeorgian": "თემურ კათამაძე",
+      "role": "Flag Bearer, Protester",
+      "category": "civic",
+      "actionType": "arrested",
+      "action": "Fined 2,800 GEL after 48-day hunger strike. Transferred between clinics.",
+      "date": "March 2025",
+      "source": "Civil.ge",
+      "verification": {
+        "status": "likely_verified",
+        "confidence": "medium",
+        "method": "source: Civil.ge",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "luka-kintsurashvili",
+      "name": "Luka Kintsurashvili",
+      "role": "Activist",
+      "category": "civic",
+      "actionType": "arrested",
+      "action": "Detained after police demanded access to Telegram. Previous victim of police violence July 2024.",
+      "date": "April 2025",
+      "source": "Civil.ge",
+      "verification": {
+        "status": "likely_verified",
+        "confidence": "medium",
+        "method": "source: Civil.ge",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "tako-kuratishvili",
+      "name": "Tako Kuratishvili",
+      "role": "Activist",
+      "category": "civic",
+      "actionType": "arrested",
+      "action": "Arrested near parliament while holding banner \"Antsukhelidze is immortal!\"",
+      "date": "March 2025",
+      "source": "Civil.ge",
+      "verification": {
+        "status": "likely_verified",
+        "confidence": "medium",
+        "method": "source: Civil.ge",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "sandro-kinkladze",
+      "name": "Sandro Kinkladze",
+      "role": "18-year-old Activist",
+      "category": "civic",
+      "actionType": "spoke out",
+      "action": "Fled Georgia with wife for security reasons after being followed by government.",
+      "date": "March 2025",
+      "source": "Civil.ge",
+      "verification": {
+        "status": "likely_verified",
+        "confidence": "medium",
+        "method": "source: Civil.ge",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "elene-khubulava",
+      "name": "Elene Khubulava",
+      "role": "Activist",
+      "category": "civic",
+      "actionType": "spoke out",
+      "action": "Wife of Sandro Kinkladze. Fled Georgia for security reasons.",
+      "date": "March 2025",
+      "source": "Civil.ge",
+      "verification": {
+        "status": "likely_verified",
+        "confidence": "medium",
+        "method": "source: Civil.ge",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "kristi-pirveli",
+      "name": "Kristi Pirveli",
+      "role": "Co-founder, KRAB Coffee",
+      "category": "civic",
+      "actionType": "tortured",
+      "action": "Attacked on street. Internal tooth fracture, bruised spleen. Offered free coffee to protesters.",
+      "date": "March 2025",
+      "source": "Civil.ge",
+      "verification": {
+        "status": "likely_verified",
+        "confidence": "medium",
+        "method": "source: Civil.ge",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "barbare-rokita",
+      "name": "Barbare Rokita",
+      "role": "Co-founder, KRAB Coffee",
+      "category": "civic",
+      "actionType": "tortured",
+      "action": "Attacked alongside partner. Broken nose requiring surgery.",
+      "date": "March 2025",
+      "source": "Civil.ge",
+      "verification": {
+        "status": "likely_verified",
+        "confidence": "medium",
+        "method": "source: Civil.ge",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "misha-andguladze",
+      "name": "Misha Andguladze",
+      "role": "Comedian and Actor",
+      "category": "artist",
+      "actionType": "tortured",
+      "action": "Physically assaulted by Georgians in the Hague, Netherlands while on tour.",
+      "date": "March 2025",
+      "source": "Civil.ge",
+      "verification": {
+        "status": "likely_verified",
+        "confidence": "medium",
+        "method": "source: Civil.ge",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "davit-gabunia-tornado",
+      "name": "Davit \"Tornado\" Gabunia",
+      "role": "Musician and Activist",
+      "category": "artist",
+      "actionType": "tortured",
+      "action": "Assaulted by GD supporter Misha Meskhi.",
+      "date": "March 2025",
+      "source": "Civil.ge",
+      "verification": {
+        "status": "likely_verified",
+        "confidence": "medium",
+        "method": "source: Civil.ge",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "sandro-tsnobiladze",
+      "name": "Aleksandre (Sandro) Tsnobiladze",
+      "role": "Sports Commentator",
+      "category": "civic",
+      "actionType": "arrested",
+      "action": "House searched by Special Investigative Service. Believes it's retaliation for protest participation.",
+      "date": "February 2025",
+      "source": "Civil.ge",
+      "verification": {
+        "status": "likely_verified",
+        "confidence": "medium",
+        "method": "source: Civil.ge",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "ucha-abashidze",
+      "name": "Ucha Abashidze",
+      "role": "Pro-Ukrainian Military Blogger",
+      "category": "prisoner",
+      "actionType": "arrested",
+      "action": "Sentenced to 5 years in prison. Arrested May 2024 with suspected planted weapons.",
+      "date": "May 2024 - February 2025",
+      "source": "Civil.ge",
+      "verification": {
+        "status": "likely_verified",
+        "confidence": "medium",
+        "method": "source: Civil.ge",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "mariam-iashvili",
+      "name": "Mariam Iashvili",
+      "role": "Wife of Ucha Abashidze",
+      "category": "prisoner",
+      "actionType": "arrested",
+      "action": "Sentenced to 4 years. Arrested days after her spouse.",
+      "date": "May 2024",
+      "source": "Civil.ge",
+      "verification": {
+        "status": "likely_verified",
+        "confidence": "medium",
+        "method": "source: Civil.ge",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "anri-kakabadze-pianist",
+      "name": "Anri Kakabadze",
+      "role": "Pianist, Student",
+      "category": "prisoner",
+      "actionType": "arrested",
+      "action": "Student of Batumi State University. Remanded in custody for second time.",
+      "date": "December 2024 - February 2025",
+      "source": "Civil.ge",
+      "verification": {
+        "status": "likely_verified",
+        "confidence": "medium",
+        "method": "source: Civil.ge",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "omar-okribelashvili",
+      "name": "Omar Okribelashvili",
+      "role": "Protester",
+      "category": "prisoner",
+      "actionType": "arrested",
+      "action": "Sentenced to 10 months (reduced from 3 years) for damaging Parliament barrier during May 2024 protests.",
+      "date": "May 2024",
+      "source": "Civil.ge",
+      "verification": {
+        "status": "likely_verified",
+        "confidence": "medium",
+        "method": "source: Civil.ge",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "kristine-botkoveli",
+      "name": "Kristine Botkoveli (Nancy Woland)",
+      "role": "Activist, Founder of \"Daitove\" Group",
+      "category": "civic",
+      "actionType": "arrested",
+      "action": "Leading activist and founder of largest protest social media group. Fined 5,000 GEL.",
+      "date": "February 2025",
+      "source": "Civil.ge",
+      "verification": {
+        "status": "likely_verified",
+        "confidence": "medium",
+        "method": "source: Civil.ge",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "vakhtang-khvintevani",
+      "name": "Vakhtang Khvintevani",
+      "role": "19-year-old Student",
+      "category": "civic",
+      "actionType": "arrested",
+      "action": "Fined 5,000 GEL for blocking road.",
+      "date": "February 2025",
+      "source": "Civil.ge",
+      "verification": {
+        "status": "likely_verified",
+        "confidence": "medium",
+        "method": "source: Civil.ge",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "giorgi-kldiashvili",
+      "name": "Giorgi Kldiashvili",
+      "nameGeorgian": "გიორგი კლდიაშვილი",
+      "role": "Executive Director, IDFI",
+      "category": "civic",
+      "actionType": "arrested",
+      "action": "Fined 5,000 GEL for protesting on Rustaveli Avenue.",
+      "date": "February 2025",
+      "source": "Civil.ge",
+      "verification": {
+        "status": "likely_verified",
+        "confidence": "medium",
+        "method": "source: Civil.ge",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "aleksi-petriashvili",
+      "name": "Aleksi Petriashvili",
+      "role": "Georgian Diplomat",
+      "category": "diplomat",
+      "actionType": "arrested",
+      "action": "Fined 5,000 GEL and banned from carrying weapon for 3 years.",
+      "quote": "I am being penalized for fighting for Georgia's European and democratic future.",
+      "date": "February 2025",
+      "source": "Civil.ge",
+      "verification": {
+        "status": "likely_verified",
+        "confidence": "medium",
+        "method": "source: Civil.ge",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "vazha-gaprindashvili",
+      "name": "Vazha Gaprindashvili",
+      "role": "Doctor",
+      "category": "civic",
+      "actionType": "arrested",
+      "action": "Fined 500 GEL. Requested judge's recusal citing Western sanctions. Refused to pay.",
+      "date": "February 2025",
+      "source": "Civil.ge",
+      "verification": {
+        "status": "likely_verified",
+        "confidence": "medium",
+        "method": "source: Civil.ge",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "kakhaber-abshilava",
+      "name": "Kakhaber Abshilava",
+      "role": "Internally Displaced Person",
+      "category": "civic",
+      "actionType": "arrested",
+      "action": "Fined 5,000 GEL despite receiving only 45 GEL monthly IDP allowance.",
+      "date": "February 2025",
+      "source": "Civil.ge",
+      "verification": {
+        "status": "likely_verified",
+        "confidence": "medium",
+        "method": "source: Civil.ge",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "mamuka-diasamidze",
+      "name": "Mamuka Diasamidze",
+      "role": "Protester",
+      "category": "prisoner",
+      "actionType": "tortured",
+      "action": "Allegedly kicked by US-sanctioned Special Task head Zviad Kharazishvili.",
+      "date": "February 2025",
+      "source": "Civil.ge",
+      "verification": {
+        "status": "likely_verified",
+        "confidence": "medium",
+        "method": "source: Civil.ge",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "lasha-gabitashvili",
+      "name": "Lasha Gabitashvili",
+      "role": "Activist",
+      "category": "civic",
+      "actionType": "tortured",
+      "action": "Attacked by 3 masked men in second assault. Previously beaten by GD MPs in Abu Dhabi.",
+      "quote": "It is time for new elections to be scheduled and for those in prison to be released.",
+      "date": "February 2025",
+      "source": "Civil.ge",
+      "verification": {
+        "status": "likely_verified",
+        "confidence": "medium",
+        "method": "source: Civil.ge",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "nikoloz-latsabidze",
+      "name": "Nikoloz Latsabidze",
+      "role": "Activist",
+      "category": "civic",
+      "actionType": "tortured",
+      "action": "Attacked by thugs. Hit near eye.",
+      "quote": "Friends, I survived. People saved me, and I am fine.",
+      "date": "February 2025",
+      "source": "Civil.ge",
+      "verification": {
+        "status": "likely_verified",
+        "confidence": "medium",
+        "method": "source: Civil.ge",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "bacho-kajaia",
+      "name": "Bacho Kajaia",
+      "role": "Actor",
+      "category": "artist",
+      "actionType": "arrested",
+      "action": "Fined 5,000 GEL for blocking road.",
+      "date": "February 2025",
+      "source": "Civil.ge",
+      "verification": {
+        "status": "likely_verified",
+        "confidence": "medium",
+        "method": "source: Civil.ge",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "ana-tkebuchava",
+      "name": "Ana Tkebuchava",
+      "role": "Actress",
+      "category": "artist",
+      "actionType": "arrested",
+      "action": "Fined 5,000 GEL for blocking road.",
+      "date": "February 2025",
+      "source": "Civil.ge",
+      "verification": {
+        "status": "likely_verified",
+        "confidence": "medium",
+        "method": "source: Civil.ge",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "mariam-sitchinava",
+      "name": "Mariam Sitchinava",
+      "role": "Member, Droa Party",
+      "category": "civic",
+      "actionType": "arrested",
+      "action": "Fined 5,000 GEL for wearing a mask during Zugdidi protest.",
+      "date": "February 2025",
+      "source": "Civil.ge",
+      "verification": {
+        "status": "likely_verified",
+        "confidence": "medium",
+        "method": "source: Civil.ge",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "davit-bragvadze",
+      "name": "Davit Bragvadze",
+      "role": "Professor, International Black Sea University",
+      "category": "academic",
+      "actionType": "arrested",
+      "action": "Fined 5,000 GEL for protesting on Rustaveli Avenue.",
+      "date": "February 2025",
+      "source": "Civil.ge",
+      "verification": {
+        "status": "likely_verified",
+        "confidence": "medium",
+        "method": "source: Civil.ge",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "zura-tsetskhladze",
+      "name": "Zura Tsetskhladze",
+      "role": "Father of Political Prisoner Zviad",
+      "category": "civic",
+      "actionType": "arrested",
+      "action": "Fined 5,000 GEL for blocking road.",
+      "date": "February 2025",
+      "source": "Civil.ge",
+      "verification": {
+        "status": "likely_verified",
+        "confidence": "medium",
+        "method": "source: Civil.ge",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "gigi-ugulava",
+      "name": "Gigi Ugulava",
+      "nameGeorgian": "გიგი უგულავა",
+      "role": "Opposition Politician, Former Tbilisi Mayor",
+      "category": "prisoner",
+      "actionType": "arrested",
+      "action": "Fined 5,000 GEL for blocking road during January protests.",
+      "date": "February 2025",
+      "source": "Civil.ge",
+      "verification": {
+        "status": "likely_verified",
+        "confidence": "medium",
+        "method": "source: Civil.ge",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "nika-narsia",
+      "name": "Nika Narsia",
+      "role": "Activist",
+      "category": "civic",
+      "actionType": "arrested",
+      "action": "Fined 5,000 GEL for the second time. Police came to house at 8 AM.",
+      "date": "February 2025",
+      "source": "Civil.ge",
+      "verification": {
+        "status": "likely_verified",
+        "confidence": "medium",
+        "method": "source: Civil.ge",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "giorgi-mumladze",
+      "name": "Giorgi Mumladze",
+      "role": "Activist",
+      "category": "civic",
+      "actionType": "arrested",
+      "action": "Fined 5,000 GEL for second time. Handed fine without trial under new law.",
+      "date": "February 2025",
+      "source": "Civil.ge",
+      "verification": {
+        "status": "likely_verified",
+        "confidence": "medium",
+        "method": "source: Civil.ge",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "nadim-khmaladze",
+      "name": "Nadim Khmaladze",
+      "role": "Flag Bearer",
+      "category": "civic",
+      "actionType": "arrested",
+      "action": "Fined 5,000 GEL for the third time.",
+      "date": "February 2025",
+      "source": "Civil.ge",
+      "verification": {
+        "status": "likely_verified",
+        "confidence": "medium",
+        "method": "source: Civil.ge",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "basti-mgaloblishvili",
+      "name": "Basti Mgaloblishvili",
+      "role": "Journalist, Publika",
+      "category": "journalist",
+      "actionType": "arrested",
+      "action": "Fined 5,000 GEL despite displaying press credentials.",
+      "quote": "Are you really charging us 5,000 GEL for blocking the road, or just disrupting our jobs?",
+      "date": "February 2025",
+      "source": "Civil.ge",
+      "verification": {
+        "status": "likely_verified",
+        "confidence": "medium",
+        "method": "source: Civil.ge",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "tornike-skhvitaridze",
+      "name": "Tornike Skhvitaridze",
+      "role": "Brother of Political Prisoner Saba",
+      "category": "civic",
+      "actionType": "arrested",
+      "action": "Fined 5,000 GEL. Brother Saba is in custody.",
+      "date": "February 2025",
+      "source": "Civil.ge",
+      "verification": {
+        "status": "likely_verified",
+        "confidence": "medium",
+        "method": "source: Civil.ge",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "sergo-mariamidze",
+      "name": "Sergo Mariamidze",
+      "role": "Activist",
+      "category": "prisoner",
+      "actionType": "arrested",
+      "action": "Detained after police stopped him returning from rally.",
+      "date": "February 2025",
+      "source": "Civil.ge",
+      "verification": {
+        "status": "likely_verified",
+        "confidence": "medium",
+        "method": "source: Civil.ge",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "mariam-mekantsishvili",
+      "name": "Mariam Mekantsishvili",
+      "role": "Activist",
+      "category": "civic",
+      "actionType": "arrested",
+      "action": "Forcibly detained on 86th day of protests.",
+      "date": "February 2025",
+      "source": "Civil.ge",
+      "verification": {
+        "status": "likely_verified",
+        "confidence": "medium",
+        "method": "source: Civil.ge",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "soso-berikashvili",
+      "name": "Soso Berikashvili",
+      "role": "Economist and Professor",
+      "category": "academic",
+      "actionType": "arrested",
+      "action": "Fined 5,000 GEL. Police brought report to his house.",
+      "date": "February 2025",
+      "source": "Civil.ge",
+      "verification": {
+        "status": "likely_verified",
+        "confidence": "medium",
+        "method": "source: Civil.ge",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "lasha-diarovi",
+      "name": "Lasha Diarovi",
+      "role": "Activist",
+      "category": "civic",
+      "actionType": "arrested",
+      "action": "Fined 5,000 GEL.",
+      "quote": "Let's not be afraid. We will win!",
+      "date": "February 2025",
+      "source": "Civil.ge",
+      "verification": {
+        "status": "likely_verified",
+        "confidence": "medium",
+        "method": "source: Civil.ge",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "gigi-gigiadze",
+      "name": "Gigi Gigiadze",
+      "role": "Researcher, Former Ambassador to Denmark",
+      "category": "diplomat",
+      "actionType": "arrested",
+      "action": "Received verbal warning for protesting on Chavchavadze Avenue.",
+      "date": "March 2025",
+      "source": "Civil.ge",
+      "verification": {
+        "status": "likely_verified",
+        "confidence": "medium",
+        "method": "source: Civil.ge",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "aleksandre-keshelashvili",
+      "name": "Aleksandre Keshelashvili",
+      "role": "Journalist, Publika",
+      "category": "journalist",
+      "actionType": "tortured",
+      "action": "Severely beaten by riot police. Lost consciousness multiple times. Required nose surgery.",
+      "quote": "When I thought it was finally over, I looked up—and that's when I got hit the hardest.",
+      "date": "November 2024",
+      "source": "Civil.ge",
+      "verification": {
+        "status": "likely_verified",
+        "confidence": "medium",
+        "method": "source: Civil.ge",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "nano-chakvetadze",
+      "name": "Nano Chakvetadze",
+      "role": "Journalist, Formula TV",
+      "category": "journalist",
+      "actionType": "arrested",
+      "action": "Fined 5,000 GEL while carrying out professional duties.",
+      "date": "March 2025",
+      "source": "Civil.ge",
+      "verification": {
+        "status": "likely_verified",
+        "confidence": "medium",
+        "method": "source: Civil.ge",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "giorgi-mosiashvili",
+      "name": "Giorgi Mosiashvili",
+      "role": "Cameraman, TV Pirveli",
+      "category": "journalist",
+      "actionType": "arrested",
+      "action": "Fined 5,000 GEL despite telling police he was working as journalist.",
+      "date": "February 2025",
+      "source": "Civil.ge",
+      "verification": {
+        "status": "likely_verified",
+        "confidence": "medium",
+        "method": "source: Civil.ge",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "lekso-kavtaradze",
+      "name": "Lekso Kavtaradze",
+      "role": "Singer",
+      "category": "artist",
+      "actionType": "arrested",
+      "action": "Fined 500 GEL for blocking road.",
+      "date": "February 2025",
+      "source": "Civil.ge",
+      "verification": {
+        "status": "likely_verified",
+        "confidence": "medium",
+        "method": "source: Civil.ge",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "ana-kvanchilashvili",
+      "name": "Ana Kvanchilashvili",
+      "role": "Activist",
+      "category": "civic",
+      "actionType": "tortured",
+      "action": "Georgian and Ukrainian flags cut down from her balcony by unknown persons.",
+      "date": "February 2025",
+      "source": "Civil.ge",
+      "verification": {
+        "status": "likely_verified",
+        "confidence": "medium",
+        "method": "source: Civil.ge",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "mamuka-jorbenidze",
+      "name": "Mamuka Jorbenidze",
+      "role": "Dean, Batumi State University",
+      "category": "academic",
+      "actionType": "arrested",
+      "action": "Arrested with 4 students on December 9. Released on bail January 28.",
+      "date": "December 2024",
+      "source": "Civil.ge",
+      "verification": {
+        "status": "likely_verified",
+        "confidence": "medium",
+        "method": "source: Civil.ge",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "giorgi-kekelidze",
+      "name": "Giorgi Kekelidze",
+      "role": "Activist",
+      "category": "civic",
+      "actionType": "arrested",
+      "action": "Detained by black-uniformed police on Bakhtrioni Street.",
+      "date": "February 2025",
+      "source": "Civil.ge",
+      "verification": {
+        "status": "likely_verified",
+        "confidence": "medium",
+        "method": "source: Civil.ge",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "levan-gogichashvili",
+      "name": "Levan Gogichashvili",
+      "role": "Member, Gakharia – For Georgia",
+      "category": "civic",
+      "actionType": "arrested",
+      "action": "Arrested during attempt to block traffic on 75th consecutive day of protests.",
+      "date": "February 2025",
+      "source": "Civil.ge",
+      "verification": {
+        "status": "likely_verified",
+        "confidence": "medium",
+        "method": "source: Civil.ge",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "badri-grigalashvili",
+      "name": "Badri Grigalashvili",
+      "role": "Member, Coalition for Change",
+      "category": "civic",
+      "actionType": "arrested",
+      "action": "Fined 2,400 GEL after arrest near Tbilisi Mall protest.",
+      "date": "February 2025",
+      "source": "Civil.ge",
+      "verification": {
+        "status": "likely_verified",
+        "confidence": "medium",
+        "method": "source: Civil.ge",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "koba-khabazi",
+      "name": "Koba Khabazi",
+      "role": "Member, Coalition for Change",
+      "category": "civic",
+      "actionType": "arrested",
+      "action": "Fined 500 GEL. Banned from carrying weapon for 3 years.",
+      "date": "February 2025",
+      "source": "Civil.ge",
+      "verification": {
+        "status": "likely_verified",
+        "confidence": "medium",
+        "method": "source: Civil.ge",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "ani-milashvili",
+      "name": "Ani Milashvili",
+      "role": "Activist and Publisher",
+      "category": "civic",
+      "actionType": "arrested",
+      "action": "Fined 5,000 GEL for protesting on January 18.",
+      "date": "February 2025",
+      "source": "Civil.ge",
+      "verification": {
+        "status": "likely_verified",
+        "confidence": "medium",
+        "method": "source: Civil.ge",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "elene-kaikhosroshvili",
+      "name": "Elene Kaikhosroshvili",
+      "role": "Activist",
+      "category": "civic",
+      "actionType": "arrested",
+      "action": "Fined 100 GEL for brief exchange during hearing when she said she didn't think she was in court.",
+      "date": "February 2025",
+      "source": "Civil.ge",
+      "verification": {
+        "status": "likely_verified",
+        "confidence": "medium",
+        "method": "source: Civil.ge",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "giorgi-okribelashvili",
+      "name": "Giorgi Okribelashvili",
+      "role": "Father of Political Prisoner Omar",
+      "category": "civic",
+      "actionType": "arrested",
+      "action": "Fined 3,500 GEL after arrest on Rustaveli Avenue.",
+      "date": "February 2025",
+      "source": "Civil.ge",
+      "verification": {
+        "status": "likely_verified",
+        "confidence": "medium",
+        "method": "source: Civil.ge",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "kakha-tumanishvili",
+      "name": "Kakha Tumanishvili",
+      "role": "Protester",
+      "category": "civic",
+      "actionType": "arrested",
+      "action": "Fined 2,000 GEL after detention on Rustaveli Avenue.",
+      "date": "February 2025",
+      "source": "Civil.ge",
+      "verification": {
+        "status": "likely_verified",
+        "confidence": "medium",
+        "method": "source: Civil.ge",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "aleko-elisashvili",
+      "name": "Aleko Elisashvili",
+      "nameGeorgian": "ალეკო ელისაშვილი",
+      "role": "Leader, Citizens Party",
+      "category": "prisoner",
+      "actionType": "arrested",
+      "action": "Former journalist. Punched Georgian Dream's Mamuka Mdinaradze during Foreign Agents Law hearing.",
+      "date": "September 2025",
+      "source": "OC Media",
+      "verification": {
+        "status": "likely_verified",
+        "confidence": "medium",
+        "method": "source: OC Media",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "tina-bokuchava",
+      "name": "Tina Bokuchava",
+      "nameGeorgian": "თინა ბოკუჩავა",
+      "role": "Chair, United National Movement",
+      "category": "civic",
+      "actionType": "spoke out",
+      "action": "Remains free despite commission originally created to investigate her party. Led street protests.",
+      "quote": "We will not stop until Georgia is free. This government does not represent the Georgian people.",
+      "date": "2024-2025",
+      "source": "OC Media",
+      "verification": {
+        "status": "likely_verified",
+        "confidence": "medium",
+        "method": "source: OC Media",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "levan-tsutskiridze",
+      "name": "Levan Tsutskiridze",
+      "role": "Leader, Freedom Square; Director, EECMD",
+      "category": "civic",
+      "actionType": "spoke out",
+      "action": "Established Freedom Square party in July 2024. Civil society leader turned politician.",
+      "quote": "Freedom Square is not just a party—it is a promise to the people of Georgia.",
+      "date": "2024",
+      "source": "OC Media",
+      "verification": {
+        "status": "likely_verified",
+        "confidence": "medium",
+        "method": "source: OC Media",
+        "checkedDate": "2026-01-17",
+        "notes": ""
+      }
+    },
+    {
+      "id": "giorgi-kobakhidze",
+      "name": "Giorgi Kobakhidze",
+      "role": "Secretary, Embassy of Georgia to Lithuania / Former Secretary, Embassy of Georgia to Lithuania",
+      "category": "diplomat",
+      "actions": [
+        {
+          "actionType": "fired",
+          "action": "Publicly confirmed he was dismissed specifically for signing the joint petition supporting EU integration.",
+          "date": "Late 2024"
+        },
+        {
+          "actionType": "signed",
+          "action": "Signed the joint diplomatic petition supporting EU integration, knowing the consequences.",
+          "date": "November 2024",
+          "letterName": "Diplomatic Corps Petition"
+        }
+      ],
+      "source": "Civil.ge",
+      "consolidatedFrom": [
+        "giorgi-kobakhidze-diplomat",
+        "giorgi-kobakhidze-signed"
+      ],
+      "verification": {
+        "status": "likely_verified",
+        "confidence": "medium",
+        "method": "source: Civil.ge",
+        "checkedDate": "2026-01-17",
+        "notes": "Consolidated from multiple action entries"
+      }
+    },
+    {
+      "id": "mzia-amaghlobeli",
+      "name": "Mzia Amaghlobeli",
+      "role": "Co-founder, Batumelebi and Netgazeti",
+      "category": "journalist",
+      "actions": [
+        {
+          "actionType": "arrested",
+          "action": "Prominent investigative journalist sentenced to 2 years in prison. Arrested during December 2024 protests, reportedly spat on by police, denied medical care.",
+          "date": "Arrested December 2024, Sentenced August 6, 2025",
+          "quote": "I feel a special responsibility towards my associates, colleagues, friends and family. I don't want my hunger to weaken you."
+        },
+        {
+          "actionType": "spoke out",
+          "action": "Founded two of Georgia's most critical independent news outlets. Decades of investigative journalism exposing corruption and abuse of power.",
+          "date": "2005-2024",
+          "quote": "Truth is our only weapon."
+        }
+      ],
+      "source": "Amnesty International",
+      "consolidatedFrom": [
+        "mzia-amaghlobeli",
+        "mzia-amaghlobeli-journalist"
+      ],
+      "nameGeorgian": "მზია ამაღლობელი",
+      "sourceUrl": "https://www.amnesty.org/en/latest/news/2025/08/georgia-impunity-prevails-as-mzia-amaghlobeli-to-be-jailed-after-ill-treatment-and-an-unfair-trial/",
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "method": "wikipedia, amnesty, cpj",
+        "checkedDate": "2026-01-17",
+        "notes": "Consolidated from multiple action entries"
+      }
+    },
+    {
+      "id": "paata-burchuladze",
+      "name": "Paata Burchuladze",
+      "role": "Operatic Bass, Founder of \"Rustaveli Avenue\" Movement / Operatic Bass, \"Rustaveli Avenue\" Movement Leader",
+      "category": "prisoner",
+      "actions": [
+        {
+          "actionType": "arrested",
+          "action": "World-famous singer turned opposition figure. Arrested during October 4 crackdown, facing charges for \"group violence.\"",
+          "date": "October 2024",
+          "quote": "From this moment the Interior Ministry must obey the Georgian people, not Ivanishvili."
+        },
+        {
+          "actionType": "organized",
+          "action": "World-renowned opera singer who founded the \"Rustaveli Avenue\" civil movement. Used his international fame to galvanize opposition to authoritarian drift.",
+          "date": "2024",
+          "quote": "The Georgian people will never bow to tyranny."
+        }
+      ],
+      "source": "Civil.ge",
+      "consolidatedFrom": [
+        "paata-burchuladze",
+        "paata-burchuladze-artist"
+      ],
+      "nameGeorgian": "პაატა ბურჭულაძე",
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "method": "wikipedia, georgiatoday.ge, 1tv.ge",
+        "checkedDate": "2026-01-17",
+        "notes": "Consolidated from multiple action entries"
+      }
+    },
+    {
+      "id": "tamar-chugoshvili",
+      "name": "Tamar Chugoshvili",
+      "role": "Former First Vice-Speaker of Parliament / First Deputy Speaker of Parliament",
+      "category": "official",
+      "actions": [
+        {
+          "actionType": "defected",
+          "action": "Minutes after GD voted down its own electoral reform promise, she resigned from the parliamentary majority and her position as First Deputy Speaker—becoming the highest-ranking defector in the 2019 schism.",
+          "date": "November 14, 2019",
+          "quote": "I have no other choice after today's vote. I was among those trying to convince the international community and Georgian society that the country would switch to a fully proportional electoral system."
+        },
+        {
+          "actionType": "resigned",
+          "action": "Resigned after party reneged on proportional electoral reform.",
+          "date": "November 2019",
+          "quote": "I could not explain to partners why the party had lied."
+        }
+      ],
+      "source": "Civil.ge",
+      "consolidatedFrom": [
+        "tamar-chugoshvili-2019",
+        "tamar-chugoshvili"
+      ],
+      "nameGeorgian": "თამარ ჩუღოშვილი",
+      "sourceUrl": "https://civil.ge/archives/326325",
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "method": "civil.ge",
+        "checkedDate": "2026-01-17",
+        "notes": "Consolidated from multiple action entries"
+      }
+    },
+    {
+      "id": "ana-dolidze",
+      "name": "Ana Dolidze",
+      "role": "Former Member, High Council of Justice / Leader, For the People Party",
+      "category": "official",
+      "actions": [
+        {
+          "actionType": "resigned",
+          "action": "Resigned exposing nepotism and corruption of the judicial \"Clan.\"",
+          "date": "2020",
+          "quote": "This building can't be an arena for my fight anymore."
+        },
+        {
+          "actionType": "spoke out",
+          "action": "Former deputy defence minister. Founded party focusing on judicial reforms.",
+          "date": "2024-2025",
+          "quote": "The rule of law is not negotiable. We fight for an independent judiciary."
+        }
+      ],
+      "source": "Civil.ge",
+      "consolidatedFrom": [
+        "ana-dolidze",
+        "anna-dolidze-politician"
+      ],
+      "nameGeorgian": "ანა დოლიძე",
+      "verification": {
+        "status": "likely_verified",
+        "confidence": "medium",
+        "method": "source: Civil.ge",
+        "checkedDate": "2026-01-17",
+        "notes": "Consolidated from multiple action entries"
+      }
+    }
+  ]
+}

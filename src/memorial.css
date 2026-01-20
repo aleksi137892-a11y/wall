@@ -1,0 +1,419 @@
+@font-face {
+  font-family: "Tiempos Text";
+  src: url("/fonts/TiemposText-Regular.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Tiempos Text";
+  src: url("/fonts/TiemposText-Italic.otf") format("opentype");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Tiempos Headline";
+  src: url("/fonts/TiemposHeadline-Regular.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Tiempos Headline";
+  src: url("/fonts/TiemposHeadline-Italic.otf") format("opentype");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "National 2";
+  src: url("/fonts/National2-Regular.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "National 2";
+  src: url("/fonts/National2-Medium.otf") format("opentype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "National 2";
+  src: url("/fonts/National2-Bold.otf") format("opentype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  --wall-bg: #0a0a0a;
+  --wall-text: #f8f4ed;
+  --wall-text-dim: rgba(248, 244, 237, 0.5);
+  --wall-panel: rgba(18, 18, 18, 0.92);
+  --wall-border: rgba(248, 244, 237, 0.15);
+  --font-serif: "Tiempos Text", "Noto Serif Georgian", Georgia, serif;
+  --font-display: "Tiempos Headline", "Noto Serif Georgian", Georgia, serif;
+  --font-sans: "National 2", system-ui, sans-serif;
+  --font-utility: "National 2", system-ui, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  background: var(--wall-bg);
+  color: var(--wall-text);
+  font-family: var(--font-serif);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: geometricPrecision;
+}
+
+#memorial-root {
+  width: 100%;
+  height: 100%;
+}
+
+.memorial-wall {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: var(--wall-bg);
+  cursor: grab;
+  touch-action: none;
+}
+
+.memorial-wall:active {
+  cursor: grabbing;
+}
+
+.memorial-canvas {
+  position: absolute;
+  top: 0;
+  left: 0;
+  transform-origin: 0 0;
+}
+
+.memorial-canvas.is-auto {
+  transition: transform 0.35s ease;
+}
+
+.memorial-name {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  background: transparent;
+  border: none;
+  padding: 0;
+  color: var(--wall-text);
+  line-height: 1.1;
+  text-align: left;
+  cursor: pointer;
+  transition: opacity 0.4s ease, transform 0.35s ease;
+  white-space: pre-line;
+}
+
+.memorial-name.is-focused {
+  transform: translate(-50%, -50%) scale(1.06);
+}
+
+.memorial-name.is-highlighted {
+  text-shadow: 0 0 8px rgba(248, 244, 237, 0.2);
+}
+
+.memorial-name:focus-visible {
+  outline: 1px solid rgba(248, 244, 237, 0.5);
+  outline-offset: 6px;
+}
+
+.quote-anchor {
+  position: absolute;
+  max-width: 360px;
+  color: var(--wall-text-dim);
+  line-height: 1.5;
+  pointer-events: auto;
+  cursor: pointer;
+  white-space: pre-line;
+}
+
+.quote-anchor.is-highlighted {
+  color: var(--wall-text);
+}
+
+.quote-panel {
+  position: absolute;
+  right: 32px;
+  bottom: 32px;
+  width: 320px;
+  padding: 18px 20px;
+  background: var(--wall-panel);
+  border: 1px solid var(--wall-border);
+  opacity: 0;
+  transform: translateY(12px);
+  transition: opacity 0.35s ease, transform 0.35s ease;
+  pointer-events: none;
+}
+
+.quote-panel.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+  pointer-events: auto;
+}
+
+.quote-panel-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.quote-panel-label {
+  font-family: var(--font-sans);
+  font-size: 0.65rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--wall-text-dim);
+}
+
+.quote-panel-close {
+  background: none;
+  border: 1px solid var(--wall-border);
+  color: var(--wall-text);
+  font-size: 0.7rem;
+  padding: 4px 8px;
+  cursor: pointer;
+}
+
+.quote-panel-body {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.quote-panel-quote {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: 0.95rem;
+  line-height: 1.5;
+  margin: 0;
+}
+
+.quote-panel-attribution {
+  font-family: var(--font-sans);
+  font-size: 0.9rem;
+}
+
+.quote-panel-role,
+.quote-panel-context {
+  font-family: var(--font-sans);
+  font-size: 0.75rem;
+  color: var(--wall-text-dim);
+  line-height: 1.4;
+}
+
+.quote-panel-empty {
+  font-family: var(--font-sans);
+  font-size: 0.8rem;
+  color: var(--wall-text-dim);
+}
+
+.search-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.55);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.25s ease;
+}
+
+.search-overlay.is-open {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.search-panel {
+  position: absolute;
+  top: 32px;
+  left: 32px;
+  width: 320px;
+  padding: 16px;
+  background: var(--wall-panel);
+  border: 1px solid var(--wall-border);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  backdrop-filter: blur(12px);
+}
+.profile-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(6, 6, 6, 0.9);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 6vh 8vw;
+}
+
+.profile-content {
+  max-width: 860px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  color: var(--wall-text);
+}
+
+.profile-identity {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.profile-name {
+  font-family: var(--font-display);
+  font-size: clamp(32px, 5vw, 64px);
+}
+
+.profile-role {
+  font-family: var(--font-sans);
+  font-size: 1rem;
+  color: var(--wall-text-dim);
+}
+
+.profile-photo img {
+  width: 100%;
+  max-height: 460px;
+  object-fit: cover;
+  border: 1px solid var(--wall-border);
+}
+
+.profile-photo--empty {
+  width: 100%;
+  height: 320px;
+  border: 1px solid var(--wall-border);
+  background: rgba(255, 255, 255, 0.02);
+}
+
+.profile-action {
+  font-family: var(--font-sans);
+  font-size: 1rem;
+  line-height: 1.7;
+}
+
+.profile-quote {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: 1.2rem;
+  line-height: 1.6;
+  color: var(--wall-text);
+}
+
+.profile-meta {
+  display: flex;
+  gap: 18px;
+  font-size: 0.75rem;
+  color: var(--wall-text-dim);
+}
+
+.profile-close {
+  position: absolute;
+  top: 32px;
+  right: 32px;
+  background: transparent;
+  border: 1px solid var(--wall-border);
+  color: var(--wall-text);
+  font-size: 1.1rem;
+  width: 36px;
+  height: 36px;
+  cursor: pointer;
+}
+
+.profile-nav {
+  position: absolute;
+  bottom: 32px;
+  right: 32px;
+  display: flex;
+  gap: 12px;
+}
+
+.profile-arrow {
+  background: transparent;
+  border: 1px solid var(--wall-border);
+  color: var(--wall-text);
+  font-size: 1rem;
+  width: 40px;
+  height: 40px;
+  cursor: pointer;
+}
+
+.search-label {
+  font-family: var(--font-sans);
+  font-size: 0.65rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--wall-text-dim);
+}
+
+.search-input {
+  background: transparent;
+  border: 1px solid var(--wall-border);
+  color: var(--wall-text);
+  font-family: var(--font-sans);
+  font-size: 0.85rem;
+  padding: 8px 10px;
+}
+
+.search-input:focus-visible {
+  outline: 1px solid rgba(248, 244, 237, 0.5);
+}
+
+
+.search-results {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  max-height: 240px;
+  overflow-y: auto;
+}
+
+.search-result {
+  background: transparent;
+  border: 1px solid transparent;
+  color: var(--wall-text);
+  font-family: var(--font-sans);
+  font-size: 0.8rem;
+  text-align: left;
+  padding: 6px 8px;
+  cursor: pointer;
+}
+
+.search-result.is-active,
+.search-result:hover {
+  border-color: var(--wall-border);
+}
+
+.search-empty {
+  font-size: 0.75rem;
+  color: var(--wall-text-dim);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .memorial-canvas.is-auto,
+  .memorial-name,
+  .quote-panel,
+  .search-overlay {
+    transition: none;
+  }
+}

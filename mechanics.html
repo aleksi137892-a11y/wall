@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Mechanics of Capture</title>
+  <style>
+    @font-face {
+      font-family: "Tiempos Text";
+      src: url("/fonts/TiemposText-Regular.otf") format("opentype");
+      font-weight: 400;
+      font-style: normal;
+      font-display: swap;
+    }
+
+    @font-face {
+      font-family: "Tiempos Text";
+      src: url("/fonts/TiemposText-Italic.otf") format("opentype");
+      font-weight: 400;
+      font-style: italic;
+      font-display: swap;
+    }
+
+    @font-face {
+      font-family: "Tiempos Headline";
+      src: url("/fonts/TiemposHeadline-Regular.otf") format("opentype");
+      font-weight: 400;
+      font-style: normal;
+      font-display: swap;
+    }
+
+    @font-face {
+      font-family: "Tiempos Headline";
+      src: url("/fonts/TiemposHeadline-Italic.otf") format("opentype");
+      font-weight: 400;
+      font-style: italic;
+      font-display: swap;
+    }
+
+    @font-face {
+      font-family: "National 2";
+      src: url("/fonts/National2-Regular.otf") format("opentype");
+      font-weight: 400;
+      font-style: normal;
+      font-display: swap;
+    }
+
+    @font-face {
+      font-family: "National 2";
+      src: url("/fonts/National2-Medium.otf") format("opentype");
+      font-weight: 500;
+      font-style: normal;
+      font-display: swap;
+    }
+
+    @font-face {
+      font-family: "National 2";
+      src: url("/fonts/National2-Bold.otf") format("opentype");
+      font-weight: 700;
+      font-style: normal;
+      font-display: swap;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    :root {
+      --bg: #09090b;
+      --line: rgba(255, 255, 255, 0.08);
+      --line-active: rgba(255, 255, 255, 0.25);
+      --text: rgba(255, 255, 255, 0.7);
+      --text-dim: rgba(255, 255, 255, 0.35);
+      --text-bright: rgba(255, 255, 255, 0.9);
+      --accent: rgba(255, 255, 255, 0.5);
+    }
+
+    body {
+      font-family: "Tiempos Text", "Noto Serif Georgian", Georgia, serif;
+      background: var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+    }
+
+    /* Header */
+    header {
+      padding: 1.5rem 2rem;
+      border-bottom: 1px solid var(--line);
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+    }
+
+    .title {
+      font-family: "National 2", system-ui, sans-serif;
+      font-size: 0.65rem;
+      font-weight: 300;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--text-dim);
+    }
+
+    .subtitle {
+      font-family: "National 2", system-ui, sans-serif;
+      font-size: 0.6rem;
+      font-weight: 300;
+      color: var(--text-dim);
+    }
+
+    /* Main Canvas */
+    main {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+    }
+
+    .canvas {
+      position: relative;
+      width: 800px;
+      height: 700px;
+    }
+
+    /* SVG Layer */
+    svg {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+    }
+
+    .flow-line {
+      fill: none;
+      stroke: var(--line);
+      stroke-width: 0.5;
+    }
+
+    .flow-line-active {
+      stroke: var(--line-active);
+    }
+
+    .loop-path {
+      fill: none;
+      stroke: var(--line);
+      stroke-width: 0.5;
+    }
+
+    .loop-arrow {
+      fill: var(--text-dim);
+    }
+
+    /* Central Mass */
+    .mass {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      text-align: center;
+    }
+
+    .mass-circle {
+      width: 80px;
+      height: 80px;
+      border: 0.5px solid var(--line-active);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 0.75rem;
+      position: relative;
+    }
+
+    .mass-circle::before {
+      content: '';
+      position: absolute;
+      inset: 8px;
+      border: 0.5px solid var(--line);
+      border-radius: 50%;
+    }
+
+    .mass-value {
+      font-family: "National 2", system-ui, sans-serif;
+      font-size: 0.7rem;
+      font-weight: 300;
+      color: var(--text-dim);
+    }
+
+    .mass-label {
+      font-family: "National 2", system-ui, sans-serif;
+      font-size: 0.55rem;
+      font-weight: 300;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: var(--text-dim);
+    }
+
+    /* Loop Boxes */
+    .loop {
+      position: absolute;
+      width: 200px;
+      cursor: pointer;
+      transition: opacity 0.3s ease;
+    }
+
+    .loop:hover .loop-title {
+      color: var(--text-bright);
+    }
+
+    .loop-tag {
+      font-family: "National 2", system-ui, sans-serif;
+      font-size: 0.5rem;
+      font-weight: 300;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: var(--text-dim);
+      margin-bottom: 0.25rem;
+    }
+
+    .loop-title {
+      font-size: 0.8rem;
+      font-weight: 300;
+      color: var(--text);
+      margin-bottom: 0.5rem;
+      transition: color 0.3s ease;
+    }
+
+    .loop-formula {
+      font-family: "National 2", system-ui, sans-serif;
+      font-size: 0.55rem;
+      font-weight: 300;
+      color: var(--text-dim);
+      line-height: 1.6;
+    }
+
+    .loop-formula span {
+      color: var(--text);
+    }
+
+    /* Loop Positions */
+    .loop-complicity {
+      top: 80px;
+      left: 50%;
+      transform: translateX(-50%);
+      text-align: center;
+    }
+
+    .loop-hostage {
+      top: 50%;
+      right: 40px;
+      transform: translateY(-50%);
+      text-align: right;
+    }
+
+    .loop-spiral {
+      bottom: 60px;
+      left: 50%;
+      transform: translateX(-50%);
+      text-align: center;
+    }
+
+    .loop-demob {
+      top: 50%;
+      left: 40px;
+      transform: translateY(-50%);
+      text-align: left;
+    }
+
+    /* Flow Labels */
+    .flow-label {
+      position: absolute;
+      font-family: "National 2", system-ui, sans-serif;
+      font-size: 0.5rem;
+      font-weight: 300;
+      color: var(--text-dim);
+      letter-spacing: 0.05em;
+    }
+
+    /* Reinforcing indicator */
+    .reinforcing {
+      font-family: "National 2", system-ui, sans-serif;
+      font-size: 0.5rem;
+      display: inline-block;
+      padding: 0.15rem 0.3rem;
+      border: 0.5px solid var(--line);
+      border-radius: 2px;
+      color: var(--text-dim);
+      margin-top: 0.5rem;
+    }
+
+    /* Footer */
+    footer {
+      padding: 1rem 2rem;
+      border-top: 1px solid var(--line);
+      display: flex;
+      justify-content: space-between;
+      font-family: "National 2", system-ui, sans-serif;
+      font-size: 0.55rem;
+      color: var(--text-dim);
+    }
+
+    /* Animated particles */
+    .particle {
+      position: absolute;
+      width: 2px;
+      height: 2px;
+      background: var(--text-dim);
+      border-radius: 50%;
+      pointer-events: none;
+    }
+
+    /* Pulse animation for center */
+    @keyframes pulse {
+      0%, 100% { opacity: 0.3; }
+      50% { opacity: 0.6; }
+    }
+
+    .mass-circle {
+      animation: pulse 4s ease-in-out infinite;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <span class="title">The Mechanics of Capture</span>
+    <span class="subtitle">A systems dynamics model</span>
+  </header>
+
+  <main>
+    <div class="canvas">
+      <!-- SVG for lines -->
+      <svg viewBox="0 0 800 700">
+        <!-- Outer flow paths (connecting loops to center) -->
+        <!-- Top to center -->
+        <path class="flow-line" d="M 400 180 L 400 310" />
+        <!-- Right to center -->
+        <path class="flow-line" d="M 560 350 L 440 350" />
+        <!-- Bottom to center -->
+        <path class="flow-line" d="M 400 520 L 400 390" />
+        <!-- Left to center -->
+        <path class="flow-line" d="M 240 350 L 360 350" />
+
+        <!-- Loop curves (showing feedback) -->
+        <!-- Complicity loop arc -->
+        <path class="loop-path" d="M 320 160 Q 280 120 320 80 Q 400 40 480 80 Q 520 120 480 160" />
+        <polygon class="loop-arrow" points="483,155 475,165 485,165" />
+
+        <!-- Hostage loop arc -->
+        <path class="loop-path" d="M 600 280 Q 660 280 680 350 Q 660 420 600 420" />
+        <polygon class="loop-arrow" points="605,417 595,425 605,425" />
+
+        <!-- Spiral loop arc -->
+        <path class="loop-path" d="M 480 560 Q 520 600 480 640 Q 400 680 320 640 Q 280 600 320 560" />
+        <polygon class="loop-arrow" points="317,565 325,555 315,555" />
+
+        <!-- Demob loop arc -->
+        <path class="loop-path" d="M 200 420 Q 140 420 120 350 Q 140 280 200 280" />
+        <polygon class="loop-arrow" points="195,283 205,275 195,275" />
+
+        <!-- Cross-connections (loop interdependencies) -->
+        <path class="flow-line" d="M 340 180 Q 280 260 260 310" style="stroke-dasharray: 2 4;" />
+        <path class="flow-line" d="M 460 180 Q 520 260 540 310" style="stroke-dasharray: 2 4;" />
+        <path class="flow-line" d="M 260 390 Q 280 460 340 520" style="stroke-dasharray: 2 4;" />
+        <path class="flow-line" d="M 540 390 Q 520 460 460 520" style="stroke-dasharray: 2 4;" />
+      </svg>
+
+      <!-- Central Mass -->
+      <div class="mass">
+        <div class="mass-circle">
+          <span class="mass-value">M</span>
+        </div>
+        <div class="mass-label">accumulates</div>
+      </div>
+
+      <!-- Loop: Complicity (Top) -->
+      <div class="loop loop-complicity">
+        <div class="loop-tag">economic</div>
+        <div class="loop-title">The Complicity Cycle</div>
+        <div class="loop-formula">
+          contract → kickback → <span>barrier</span> → loyalty<br>
+          <span class="reinforcing">[R] +</span>
+        </div>
+      </div>
+
+      <!-- Loop: Hostage (Right) -->
+      <div class="loop loop-hostage">
+        <div class="loop-tag">legal</div>
+        <div class="loop-title">The Hostage Equilibrium</div>
+        <div class="loop-formula">
+          permit crime → collect evidence → <span>trap</span><br>
+          <span class="reinforcing">[R] +</span>
+        </div>
+      </div>
+
+      <!-- Loop: Spiral (Bottom) -->
+      <div class="loop loop-spiral">
+        <div class="loop-tag">geopolitical</div>
+        <div class="loop-title">The Autocratic Spiral</div>
+        <div class="loop-formula">
+          illiberal law → isolation → <span>pivot east</span> → consolidate<br>
+          <span class="reinforcing">[R] +</span>
+        </div>
+      </div>
+
+      <!-- Loop: Demobilization (Left) -->
+      <div class="loop loop-demob">
+        <div class="loop-tag">societal</div>
+        <div class="loop-title">The Demobilization Cycle</div>
+        <div class="loop-formula">
+          propaganda → fear → <span>apathy</span> → lower cost<br>
+          <span class="reinforcing">[R] +</span>
+        </div>
+      </div>
+
+      <!-- Flow labels -->
+      <span class="flow-label" style="top: 240px; left: 415px;">money</span>
+      <span class="flow-label" style="top: 340px; right: 180px;">immunity</span>
+      <span class="flow-label" style="bottom: 200px; left: 415px;">cover</span>
+      <span class="flow-label" style="top: 340px; left: 260px;">silence</span>
+    </div>
+  </main>
+
+  <footer>
+    <span>Four reinforcing loops feeding a central mass</span>
+    <span>[R] = self-amplifying feedback</span>
+  </footer>
+
+  <script>
+    // Minimal particle animation along flow paths
+    class FlowParticle {
+      constructor(startX, startY, endX, endY, duration) {
+        this.startX = startX;
+        this.startY = startY;
+        this.endX = endX;
+        this.endY = endY;
+        this.duration = duration;
+        this.element = document.createElement('div');
+        this.element.className = 'particle';
+        document.querySelector('.canvas').appendChild(this.element);
+        this.animate();
+      }
+
+      animate() {
+        const start = performance.now();
+        const tick = (now) => {
+          const elapsed = now - start;
+          const progress = (elapsed % this.duration) / this.duration;
+          
+          const x = this.startX + (this.endX - this.startX) * progress;
+          const y = this.startY + (this.endY - this.startY) * progress;
+          
+          this.element.style.left = `${x}px`;
+          this.element.style.top = `${y}px`;
+          this.element.style.opacity = Math.sin(progress * Math.PI) * 0.6;
+          
+          requestAnimationFrame(tick);
+        };
+        requestAnimationFrame(tick);
+      }
+    }
+
+    // Create particles for each flow
+    // Top to center
+    new FlowParticle(400, 180, 400, 310, 3000);
+    new FlowParticle(400, 180, 400, 310, 3000 + 1500);
+    
+    // Right to center
+    new FlowParticle(560, 350, 440, 350, 3500);
+    new FlowParticle(560, 350, 440, 350, 3500 + 1750);
+    
+    // Bottom to center
+    new FlowParticle(400, 520, 400, 390, 4000);
+    new FlowParticle(400, 520, 400, 390, 4000 + 2000);
+    
+    // Left to center
+    new FlowParticle(240, 350, 360, 350, 3200);
+    new FlowParticle(240, 350, 360, 350, 3200 + 1600);
+  </script>
+</body>
+</html>
